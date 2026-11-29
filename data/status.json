@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T11:03:32.474Z",
+  "generatedAt": "2026-11-29T19:11:21.605Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-11-29T11:03:32.474Z",
-      "fetchedAt": "2026-11-29T11:03:32.474Z",
+      "checkedAt": "2026-11-29T19:11:21.605Z",
+      "fetchedAt": "2026-11-29T19:11:21.605Z",
       "items": [
         {
           "id": "2.49.0.1.372.0.261128090328.e334c429-9482-4432-94cc-dfdacd837925",
@@ -34,8 +34,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-11-29T11:03:32.474Z",
-      "fetchedAt": "2026-11-29T11:03:32.474Z",
+      "checkedAt": "2026-11-29T19:11:21.605Z",
+      "fetchedAt": "2026-11-29T19:11:21.605Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/2611270261_VMware_Multiple_Vulnerabilities.pdf",
@@ -546,9 +546,19 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-11-29T11:03:32.474Z",
-      "fetchedAt": "2026-11-29T11:03:32.474Z",
+      "checkedAt": "2026-11-29T19:11:21.605Z",
+      "fetchedAt": "2026-11-29T19:11:21.605Z",
       "items": [
+        {
+          "id": "https://www.thejournal.ie/man-in-his-90s-dies-following-house-fire-in-donegal-7242223-Nov2026/",
+          "title": "Man in his 90s dies following house fire in Donegal",
+          "url": "https://www.thejournal.ie/man-in-his-90s-dies-following-house-fire-in-donegal-7242223-Nov2026/",
+          "summary": "Emergency services were alerted to the fire in Donegal Town this morning.",
+          "published": "2026-11-29T15:45:04.000Z",
+          "source": "journal",
+          "kind": "news",
+          "topic": "Public safety"
+        },
         {
           "id": "https://www.thejournal.ie/merchants-quay-ireland-says-it-is-experiencing-highest-demand-since-covid-19-pandemic-7242033-Nov2026/",
           "title": "Merchants Quay Ireland says it is experiencing highest demand since Covid-19 pandemic",
@@ -578,9 +588,20 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-11-29T11:03:32.474Z",
-      "fetchedAt": "2026-11-29T11:03:32.474Z",
-      "items": []
+      "checkedAt": "2026-11-29T19:11:21.605Z",
+      "fetchedAt": "2026-11-29T19:11:21.605Z",
+      "items": [
+        {
+          "id": "https://www.rte.ie/news/ireland/2026/1129/1601062-domestic-violence-ireland/",
+          "title": "Femicide figures at 'epidemic level' - Safe Ireland CEO",
+          "url": "https://www.rte.ie/news/ireland/2026/1129/1601062-domestic-violence-ireland/",
+          "summary": "Ireland's femicide figures are at \"epidemic level,\" according to Safe Ireland Chief Executive Christine Lodge.",
+          "published": "2026-11-29T15:19:27.000Z",
+          "source": "rte",
+          "kind": "news",
+          "topic": "Public health"
+        }
+      ]
     }
   }
 }

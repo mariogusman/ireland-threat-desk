@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T01:30:13.718Z",
+  "generatedAt": "2026-11-30T10:39:43.177Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-11-30T01:30:13.718Z",
-      "fetchedAt": "2026-11-30T01:30:13.718Z",
+      "checkedAt": "2026-11-30T10:39:43.177Z",
+      "fetchedAt": "2026-11-30T10:39:43.177Z",
       "items": [
         {
           "id": "2.49.0.1.372.0.261129204429.a80f1525-a5eb-4802-a8c3-04bb819ada62",
@@ -24,6 +24,19 @@
           "expiry": "2026-11-30T14:00:00+00:00",
           "issued": "2026-11-29T20:44:29.813988+00:00",
           "url": "https://www.met.ie/warnings-today.html"
+        },
+        {
+          "id": "2.49.0.1.372.0.261130085826.07cf2eda-f72a-4ec3-beb4-345880518cbe",
+          "title": "Status Yellow - Rain warning for Cork, Galway, Kerry",
+          "description": "Persistent rain, turning heavy at times. Be aware of potential impacts: Difficult travelling conditions Localised flooding Outdoor events impacted",
+          "level": "yellow",
+          "types": [
+            "Rain"
+          ],
+          "onset": "2026-12-01T00:00:00+00:00",
+          "expiry": "2026-12-01T14:00:00+00:00",
+          "issued": "2026-11-30T08:58:26.523003+00:00",
+          "url": "https://www.met.ie/warnings-today.html"
         }
       ]
     },
@@ -34,8 +47,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-11-30T01:30:13.718Z",
-      "fetchedAt": "2026-11-30T01:30:13.718Z",
+      "checkedAt": "2026-11-30T10:39:43.177Z",
+      "fetchedAt": "2026-11-30T10:39:43.177Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/2611270261_VMware_Multiple_Vulnerabilities.pdf",
@@ -546,9 +559,19 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-11-30T01:30:13.718Z",
-      "fetchedAt": "2026-11-30T01:30:13.718Z",
+      "checkedAt": "2026-11-30T10:39:43.177Z",
+      "fetchedAt": "2026-11-30T10:39:43.177Z",
       "items": [
+        {
+          "id": "https://www.thejournal.ie/met-eireann-rain-warning-2-7242718-Nov2026/",
+          "title": "Rain warning in place for four counties in the west and southwest",
+          "url": "https://www.thejournal.ie/met-eireann-rain-warning-2-7242718-Nov2026/",
+          "summary": "The warning kicked in for Cork, Galway, Kerry and Mayo at 2am and is to remain in place until 2pm.",
+          "published": "2026-11-30T07:23:29.000Z",
+          "source": "journal",
+          "kind": "news",
+          "topic": "Weather & flooding"
+        },
         {
           "id": "https://www.thejournal.ie/man-in-his-90s-dies-following-house-fire-in-donegal-7242223-Nov2026/",
           "title": "Man in his 90s dies following house fire in Donegal",
@@ -588,8 +611,8 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-11-30T01:30:13.718Z",
-      "fetchedAt": "2026-11-30T01:30:13.718Z",
+      "checkedAt": "2026-11-30T10:39:43.177Z",
+      "fetchedAt": "2026-11-30T10:39:43.177Z",
       "items": [
         {
           "id": "https://www.rte.ie/news/ireland/2026/1129/1601062-domestic-violence-ireland/",

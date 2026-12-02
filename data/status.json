@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T12:20:09.620Z",
+  "generatedAt": "2026-12-02T11:03:38.963Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,23 +9,9 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-01T12:20:09.620Z",
-      "fetchedAt": "2026-12-01T12:20:09.620Z",
-      "items": [
-        {
-          "id": "2.49.0.1.372.0.261130085826.07cf2eda-f72a-4ec3-beb4-345880518cbe",
-          "title": "Status Yellow - Rain warning for Cork, Galway, Kerry",
-          "description": "Persistent rain, turning heavy at times. Be aware of potential impacts: Difficult travelling conditions Localised flooding Outdoor events impacted",
-          "level": "yellow",
-          "types": [
-            "Rain"
-          ],
-          "onset": "2026-12-01T00:00:00+00:00",
-          "expiry": "2026-12-01T14:00:00+00:00",
-          "issued": "2026-11-30T08:58:26.523003+00:00",
-          "url": "https://www.met.ie/warnings-today.html"
-        }
-      ]
+      "checkedAt": "2026-12-02T11:03:38.963Z",
+      "fetchedAt": "2026-12-02T11:03:38.963Z",
+      "items": []
     },
     "ncsc": {
       "id": "ncsc",
@@ -34,8 +20,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-01T12:20:09.620Z",
-      "fetchedAt": "2026-12-01T12:20:09.620Z",
+      "checkedAt": "2026-12-02T11:03:38.963Z",
+      "fetchedAt": "2026-12-02T11:03:38.963Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/2611270261_VMware_Multiple_Vulnerabilities.pdf",
@@ -546,15 +532,25 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-01T12:20:09.620Z",
-      "fetchedAt": "2026-12-01T12:20:09.620Z",
+      "checkedAt": "2026-12-02T11:03:38.963Z",
+      "fetchedAt": "2026-12-02T11:03:38.963Z",
       "items": [
         {
-          "id": "https://www.thejournal.ie/rain-warning-in-place-across-cork-galway-and-kerry-7243491-Dec2026/",
-          "title": "Rain warning in place across Cork, Galway and Kerry",
-          "url": "https://www.thejournal.ie/rain-warning-in-place-across-cork-galway-and-kerry-7243491-Dec2026/",
-          "summary": "The Status Yellow alert is in place until 2pm.",
-          "published": "2026-12-01T07:58:51.000Z",
+          "id": "https://www.thejournal.ie/los-angeles-storm-flooding-7244939-Dec2026/",
+          "title": "Powerful storm hits Los Angeles bringing extreme flooding",
+          "url": "https://www.thejournal.ie/los-angeles-storm-flooding-7244939-Dec2026/",
+          "summary": "Footage showed downed trees that crushed vehicles and waterways overflowing their banks.",
+          "published": "2026-12-02T08:18:44.000Z",
+          "source": "journal",
+          "kind": "news",
+          "topic": "Weather & flooding"
+        },
+        {
+          "id": "https://www.thejournal.ie/met-eireann-flood-forecasting-7244845-Dec2026/",
+          "title": "What is the flood risk in your area? New forecasting service lets you find out",
+          "url": "https://www.thejournal.ie/met-eireann-flood-forecasting-7244845-Dec2026/",
+          "summary": "The service aims to make important scientific information more accessible to the public and to take precautions.",
+          "published": "2026-12-02T07:19:00.000Z",
           "source": "journal",
           "kind": "news",
           "topic": "Weather & flooding"
@@ -568,18 +564,28 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-01T12:20:09.620Z",
-      "fetchedAt": "2026-12-01T12:20:09.620Z",
+      "checkedAt": "2026-12-02T11:03:38.963Z",
+      "fetchedAt": "2026-12-02T11:03:38.963Z",
       "items": [
         {
-          "id": "https://www.rte.ie/news/ireland/2026/1129/1601062-domestic-violence-ireland/",
-          "title": "Femicide figures at 'epidemic level' - Safe Ireland CEO",
-          "url": "https://www.rte.ie/news/ireland/2026/1129/1601062-domestic-violence-ireland/",
-          "summary": "Ireland's femicide figures are at \"epidemic level,\" according to Safe Ireland Chief Executive Christine Lodge.",
-          "published": "2026-11-29T15:19:27.000Z",
+          "id": "https://www.rte.ie/news/ireland/2026/1202/1601385-flood-forecast-service/",
+          "title": "Met Éireann launches new flood forecast service",
+          "url": "https://www.rte.ie/news/ireland/2026/1202/1601385-flood-forecast-service/",
+          "summary": "A new flood forecast service has been launched by Met Éireann, providing information about potential flooding across the country.",
+          "published": "2026-12-02T00:12:22.000Z",
           "source": "rte",
           "kind": "news",
-          "topic": "Public health"
+          "topic": "Weather & flooding"
+        },
+        {
+          "id": "https://www.rte.ie/news/politics/2026/1202/1601396-politics-health/",
+          "title": "Health committee resumes after fire alarm evacuation",
+          "url": "https://www.rte.ie/news/politics/2026/1202/1601396-politics-health/",
+          "summary": "Follow the latest developments as members of the HSE Board are before the Oireachtas Committee on Health over the dismissal of Anne O'Connor as CEO.",
+          "published": "2026-12-02T07:05:59.000Z",
+          "source": "rte",
+          "kind": "news",
+          "topic": "Public safety"
         }
       ]
     }

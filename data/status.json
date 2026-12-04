@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T13:18:30.258Z",
+  "generatedAt": "2026-12-04T08:20:29.575Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-03T13:18:30.258Z",
-      "fetchedAt": "2026-12-03T13:18:30.258Z",
+      "checkedAt": "2026-12-04T08:20:29.575Z",
+      "fetchedAt": "2026-12-04T08:20:29.575Z",
       "items": []
     },
     "ncsc": {
@@ -20,8 +20,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-03T13:18:30.258Z",
-      "fetchedAt": "2026-12-03T13:18:30.258Z",
+      "checkedAt": "2026-12-04T08:20:29.575Z",
+      "fetchedAt": "2026-12-04T08:20:29.575Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/2611270261_VMware_Multiple_Vulnerabilities.pdf",
@@ -532,28 +532,18 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-03T13:18:30.258Z",
-      "fetchedAt": "2026-12-03T13:18:30.258Z",
+      "checkedAt": "2026-12-04T08:20:29.575Z",
+      "fetchedAt": "2026-12-04T08:20:29.575Z",
       "items": [
         {
-          "id": "https://www.thejournal.ie/ai-companies-strongly-support-calls-for-rapid-upgrades-to-encryption-systems-7246342-Dec2026/",
-          "title": "AI cracked maths that keeps your online banking safe, and tech giants are racing to fix it",
-          "url": "https://www.thejournal.ie/ai-companies-strongly-support-calls-for-rapid-upgrades-to-encryption-systems-7246342-Dec2026/",
-          "summary": "The US government said AI companies ‘expeditiously upgrade our digital infrastructure and cybersecurity capabilities’.",
-          "published": "2026-12-03T10:58:48.000Z",
+          "id": "https://www.thejournal.ie/mep-warns-ireland-cannot-risk-delay-in-upgrading-cybersecurity-in-face-of-ai-encryption-threat-7247631-Dec2026/",
+          "title": "MEP warns Ireland ‘cannot risk delay’ in upgrading cybersecurity in face of AI encryption threat",
+          "url": "https://www.thejournal.ie/mep-warns-ireland-cannot-risk-delay-in-upgrading-cybersecurity-in-face-of-ai-encryption-threat-7247631-Dec2026/",
+          "summary": "Barry Andrews called for Irish banks and other critical infrastructure to ‘upgrade IT systems to the most advanced cryptographic standards as soon as possible’.",
+          "published": "2026-12-04T07:34:45.000Z",
           "source": "journal",
           "kind": "news",
           "topic": "Cyber security"
-        },
-        {
-          "id": "https://www.thejournal.ie/status-yellow-fog-warning-14-counties-overnight-met-eireann-7245831-Dec2026/",
-          "title": "There's a fog warning in 14 counties this morning, and 20-minute delays on some train lines",
-          "url": "https://www.thejournal.ie/status-yellow-fog-warning-14-counties-overnight-met-eireann-7245831-Dec2026/",
-          "summary": "The warning will come into effect at 8pm and remain in place until 10am on Thursday.",
-          "published": "2026-12-03T07:40:00.000Z",
-          "source": "journal",
-          "kind": "news",
-          "topic": "Travel disruption"
         }
       ]
     },
@@ -564,25 +554,25 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-03T13:18:30.258Z",
-      "fetchedAt": "2026-12-03T13:18:30.258Z",
+      "checkedAt": "2026-12-04T08:20:29.575Z",
+      "fetchedAt": "2026-12-04T08:20:29.575Z",
       "items": [
+        {
+          "id": "https://www.rte.ie/news/ireland/2026/1203/1601526-fog-warning/",
+          "title": "Status Yellow fog warning for 14 counties expires",
+          "url": "https://www.rte.ie/news/ireland/2026/1203/1601526-fog-warning/",
+          "summary": "A Status Yellow fog warning from Met Éireann for 14 counties has expired.",
+          "published": "2026-12-03T07:11:51.000Z",
+          "source": "rte",
+          "kind": "news",
+          "topic": "Weather & flooding"
+        },
         {
           "id": "https://www.rte.ie/news/ireland/2026/1202/1601385-flood-forecast-service/",
           "title": "Met Éireann launches new flood forecast service",
           "url": "https://www.rte.ie/news/ireland/2026/1202/1601385-flood-forecast-service/",
           "summary": "A new flood forecast service has been launched by Met Éireann, providing information about potential flooding across the country.",
           "published": "2026-12-02T00:12:22.000Z",
-          "source": "rte",
-          "kind": "news",
-          "topic": "Weather & flooding"
-        },
-        {
-          "id": "https://www.rte.ie/news/2026/1203/1601526-fog-warning/",
-          "title": "Status Yellow fog warning in place for 14 counties",
-          "url": "https://www.rte.ie/news/2026/1203/1601526-fog-warning/",
-          "summary": "Met Éireann has issued a Status Yellow fog warning for 14 counties, advising road users to expect poor visibility and hazardous travelling conditions.",
-          "published": "2026-12-03T07:11:51.000Z",
           "source": "rte",
           "kind": "news",
           "topic": "Weather & flooding"

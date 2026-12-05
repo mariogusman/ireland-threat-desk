@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T00:00:12.698Z",
+  "generatedAt": "2026-12-05T07:31:26.979Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-05T00:00:12.698Z",
-      "fetchedAt": "2026-12-05T00:00:12.698Z",
+      "checkedAt": "2026-12-05T07:31:26.979Z",
+      "fetchedAt": "2026-12-05T07:31:26.979Z",
       "items": []
     },
     "ncsc": {
@@ -20,8 +20,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-05T00:00:12.698Z",
-      "fetchedAt": "2026-12-05T00:00:12.698Z",
+      "checkedAt": "2026-12-05T07:31:26.979Z",
+      "fetchedAt": "2026-12-05T07:31:26.979Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/2612040292_CVE-2026-127148.pdf",
@@ -532,20 +532,9 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-05T00:00:12.698Z",
-      "fetchedAt": "2026-12-05T00:00:12.698Z",
-      "items": [
-        {
-          "id": "https://www.thejournal.ie/mep-warns-ireland-cannot-risk-delay-in-upgrading-cybersecurity-in-face-of-ai-encryption-threat-7247631-Dec2026/",
-          "title": "MEP warns Ireland ‘cannot risk delay’ in upgrading cybersecurity in face of AI encryption threat",
-          "url": "https://www.thejournal.ie/mep-warns-ireland-cannot-risk-delay-in-upgrading-cybersecurity-in-face-of-ai-encryption-threat-7247631-Dec2026/",
-          "summary": "Barry Andrews called for Irish banks and other critical infrastructure to ‘upgrade IT systems to the most advanced cryptographic standards as soon as possible’.",
-          "published": "2026-12-04T07:34:45.000Z",
-          "source": "journal",
-          "kind": "news",
-          "topic": "Cyber security"
-        }
-      ]
+      "checkedAt": "2026-12-05T07:31:26.979Z",
+      "fetchedAt": "2026-12-05T07:31:26.979Z",
+      "items": []
     },
     "rte": {
       "id": "rte",
@@ -554,8 +543,8 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-05T00:00:12.698Z",
-      "fetchedAt": "2026-12-05T00:00:12.698Z",
+      "checkedAt": "2026-12-05T07:31:26.979Z",
+      "fetchedAt": "2026-12-05T07:31:26.979Z",
       "items": [
         {
           "id": "https://www.rte.ie/news/2026/1204/1601740-credit-union-data/",
@@ -576,16 +565,6 @@
           "source": "rte",
           "kind": "news",
           "topic": "Service disruption"
-        },
-        {
-          "id": "https://www.rte.ie/news/ireland/2026/1203/1601526-fog-warning/",
-          "title": "Status Yellow fog warning for 14 counties expires",
-          "url": "https://www.rte.ie/news/ireland/2026/1203/1601526-fog-warning/",
-          "summary": "A Status Yellow fog warning from Met Éireann for 14 counties has expired.",
-          "published": "2026-12-03T07:11:51.000Z",
-          "source": "rte",
-          "kind": "news",
-          "topic": "Weather & flooding"
         }
       ]
     }

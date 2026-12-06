@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T22:52:09.996Z",
+  "generatedAt": "2026-12-06T03:53:07.561Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-05T22:52:09.996Z",
-      "fetchedAt": "2026-12-05T22:52:09.996Z",
+      "checkedAt": "2026-12-06T03:53:07.561Z",
+      "fetchedAt": "2026-12-06T03:53:07.561Z",
       "items": []
     },
     "ncsc": {
@@ -20,8 +20,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-05T22:52:09.996Z",
-      "fetchedAt": "2026-12-05T22:52:09.996Z",
+      "checkedAt": "2026-12-06T03:53:07.561Z",
+      "fetchedAt": "2026-12-06T03:53:07.561Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/2612040292_CVE-2026-127148.pdf",
@@ -532,9 +532,20 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-05T22:52:09.996Z",
-      "fetchedAt": "2026-12-05T22:52:09.996Z",
-      "items": []
+      "checkedAt": "2026-12-06T03:53:07.561Z",
+      "fetchedAt": "2026-12-06T03:53:07.561Z",
+      "items": [
+        {
+          "id": "https://www.thejournal.ie/filming-emergency-services-dublin-7247792-Dec2026/",
+          "title": "Dublin fire chief: People filming emergency services at serious incidents is becoming a hazard",
+          "url": "https://www.thejournal.ie/filming-emergency-services-dublin-7247792-Dec2026/",
+          "summary": "The head of Ireland’s largest fire brigade told The Journal that as well as moral implications, the trend of recording these incidents is interfering and slowing down responses to serious incidents.",
+          "published": "2026-12-06T00:05:31.000Z",
+          "source": "journal",
+          "kind": "news",
+          "topic": "Public safety"
+        }
+      ]
     },
     "rte": {
       "id": "rte",
@@ -543,8 +554,8 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-05T22:52:09.996Z",
-      "fetchedAt": "2026-12-05T22:52:09.996Z",
+      "checkedAt": "2026-12-06T03:53:07.561Z",
+      "fetchedAt": "2026-12-06T03:53:07.561Z",
       "items": [
         {
           "id": "https://www.rte.ie/news/2026/1204/1601740-credit-union-data/",

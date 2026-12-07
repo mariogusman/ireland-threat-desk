@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T21:25:04.367Z",
+  "generatedAt": "2026-12-07T02:46:24.491Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-06T21:25:04.367Z",
-      "fetchedAt": "2026-12-06T21:25:04.367Z",
+      "checkedAt": "2026-12-07T02:46:24.491Z",
+      "fetchedAt": "2026-12-07T02:46:24.491Z",
       "items": []
     },
     "ncsc": {
@@ -20,8 +20,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-06T21:25:04.367Z",
-      "fetchedAt": "2026-12-06T21:25:04.367Z",
+      "checkedAt": "2026-12-07T02:46:24.491Z",
+      "fetchedAt": "2026-12-07T02:46:24.491Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/2612040292_CVE-2026-127148.pdf",
@@ -532,8 +532,8 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-06T21:25:04.367Z",
-      "fetchedAt": "2026-12-06T21:25:04.367Z",
+      "checkedAt": "2026-12-07T02:46:24.491Z",
+      "fetchedAt": "2026-12-07T02:46:24.491Z",
       "items": [
         {
           "id": "https://www.thejournal.ie/lisburn-pipe-bomb-explosion-7249538-Dec2026/",
@@ -564,8 +564,8 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-06T21:25:04.367Z",
-      "fetchedAt": "2026-12-06T21:25:04.367Z",
+      "checkedAt": "2026-12-07T02:46:24.491Z",
+      "fetchedAt": "2026-12-07T02:46:24.491Z",
       "items": [
         {
           "id": "https://www.rte.ie/news/2026/1204/1601740-credit-union-data/",

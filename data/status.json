@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T02:46:24.491Z",
+  "generatedAt": "2026-12-07T12:12:18.010Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-07T02:46:24.491Z",
-      "fetchedAt": "2026-12-07T02:46:24.491Z",
+      "checkedAt": "2026-12-07T12:12:18.010Z",
+      "fetchedAt": "2026-12-07T12:12:18.010Z",
       "items": []
     },
     "ncsc": {
@@ -20,8 +20,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-07T02:46:24.491Z",
-      "fetchedAt": "2026-12-07T02:46:24.491Z",
+      "checkedAt": "2026-12-07T12:12:18.010Z",
+      "fetchedAt": "2026-12-07T12:12:18.010Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/2612040292_CVE-2026-127148.pdf",
@@ -532,8 +532,8 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-07T02:46:24.491Z",
-      "fetchedAt": "2026-12-07T02:46:24.491Z",
+      "checkedAt": "2026-12-07T12:12:18.010Z",
+      "fetchedAt": "2026-12-07T12:12:18.010Z",
       "items": [
         {
           "id": "https://www.thejournal.ie/lisburn-pipe-bomb-explosion-7249538-Dec2026/",
@@ -541,16 +541,6 @@
           "url": "https://www.thejournal.ie/lisburn-pipe-bomb-explosion-7249538-Dec2026/",
           "summary": "They said the explosion caused minor injuries to the resident, and a number of residents were evacuated from their homes.",
           "published": "2026-12-06T11:29:30.000Z",
-          "source": "journal",
-          "kind": "news",
-          "topic": "Public safety"
-        },
-        {
-          "id": "https://www.thejournal.ie/filming-emergency-services-dublin-7247792-Dec2026/",
-          "title": "Dublin’s fire chief criticises people taking videos of emergency services at serious incidents",
-          "url": "https://www.thejournal.ie/filming-emergency-services-dublin-7247792-Dec2026/",
-          "summary": "The head of Ireland’s largest fire brigade told The Journal that as well as moral implications, the trend of recording these incidents is interfering and slowing down responses to serious incidents.",
-          "published": "2026-12-06T00:05:31.000Z",
           "source": "journal",
           "kind": "news",
           "topic": "Public safety"
@@ -564,8 +554,8 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-07T02:46:24.491Z",
-      "fetchedAt": "2026-12-07T02:46:24.491Z",
+      "checkedAt": "2026-12-07T12:12:18.010Z",
+      "fetchedAt": "2026-12-07T12:12:18.010Z",
       "items": [
         {
           "id": "https://www.rte.ie/news/2026/1204/1601740-credit-union-data/",
@@ -576,16 +566,6 @@
           "source": "rte",
           "kind": "news",
           "topic": "Cyber security"
-        },
-        {
-          "id": "https://www.rte.ie/news/ireland/2026/1203/1601646-esb-storm-powers/",
-          "title": "Homeowners left without power welcome forest proposals",
-          "url": "https://www.rte.ie/news/ireland/2026/1203/1601646-esb-storm-powers/",
-          "summary": "Homeowners who suffered electricity outages for prolonged periods during severe storms have welcomed proposed legislation that will give ESB Networks enhanced powers.",
-          "published": "2026-12-03T20:53:51.000Z",
-          "source": "rte",
-          "kind": "news",
-          "topic": "Service disruption"
         }
       ]
     }

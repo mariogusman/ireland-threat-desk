@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T12:12:18.010Z",
+  "generatedAt": "2026-12-08T02:25:34.208Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-07T12:12:18.010Z",
-      "fetchedAt": "2026-12-07T12:12:18.010Z",
+      "checkedAt": "2026-12-08T02:25:34.208Z",
+      "fetchedAt": "2026-12-08T02:25:34.208Z",
       "items": []
     },
     "ncsc": {
@@ -20,8 +20,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-07T12:12:18.010Z",
-      "fetchedAt": "2026-12-07T12:12:18.010Z",
+      "checkedAt": "2026-12-08T02:25:34.208Z",
+      "fetchedAt": "2026-12-08T02:25:34.208Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/2612040292_CVE-2026-127148.pdf",
@@ -532,20 +532,9 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-07T12:12:18.010Z",
-      "fetchedAt": "2026-12-07T12:12:18.010Z",
-      "items": [
-        {
-          "id": "https://www.thejournal.ie/lisburn-pipe-bomb-explosion-7249538-Dec2026/",
-          "title": "Residents evacuated after pipe bomb posted through letterbox explodes in Lisburn, PSNI says",
-          "url": "https://www.thejournal.ie/lisburn-pipe-bomb-explosion-7249538-Dec2026/",
-          "summary": "They said the explosion caused minor injuries to the resident, and a number of residents were evacuated from their homes.",
-          "published": "2026-12-06T11:29:30.000Z",
-          "source": "journal",
-          "kind": "news",
-          "topic": "Public safety"
-        }
-      ]
+      "checkedAt": "2026-12-08T02:25:34.208Z",
+      "fetchedAt": "2026-12-08T02:25:34.208Z",
+      "items": []
     },
     "rte": {
       "id": "rte",
@@ -554,20 +543,9 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-07T12:12:18.010Z",
-      "fetchedAt": "2026-12-07T12:12:18.010Z",
-      "items": [
-        {
-          "id": "https://www.rte.ie/news/2026/1204/1601740-credit-union-data/",
-          "title": "Gardaí recover stolen data following credit union breach",
-          "url": "https://www.rte.ie/news/2026/1204/1601740-credit-union-data/",
-          "summary": "Gardaí have identified and recovered the dataset stolen from Wellington IT's systems which led to 40 data breach notifications from Credit Unions last month.",
-          "published": "2026-12-04T16:55:24.000Z",
-          "source": "rte",
-          "kind": "news",
-          "topic": "Cyber security"
-        }
-      ]
+      "checkedAt": "2026-12-08T02:25:34.208Z",
+      "fetchedAt": "2026-12-08T02:25:34.208Z",
+      "items": []
     }
   }
 }

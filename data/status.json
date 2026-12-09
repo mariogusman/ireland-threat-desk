@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T00:21:49.597Z",
+  "generatedAt": "2026-12-09T11:49:17.989Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-09T00:21:49.597Z",
-      "fetchedAt": "2026-12-09T00:21:49.597Z",
+      "checkedAt": "2026-12-09T11:49:17.989Z",
+      "fetchedAt": "2026-12-09T11:49:17.989Z",
       "items": []
     },
     "ncsc": {
@@ -20,8 +20,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-09T00:21:49.597Z",
-      "fetchedAt": "2026-12-09T00:21:49.597Z",
+      "checkedAt": "2026-12-09T11:49:17.989Z",
+      "fetchedAt": "2026-12-09T11:49:17.989Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/2612080333_CVE-2026-125690.pdf",
@@ -532,9 +532,20 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-09T00:21:49.597Z",
-      "fetchedAt": "2026-12-09T00:21:49.597Z",
-      "items": []
+      "checkedAt": "2026-12-09T11:49:17.989Z",
+      "fetchedAt": "2026-12-09T11:49:17.989Z",
+      "items": [
+        {
+          "id": "https://www.thejournal.ie/australias-biggest-grocer-closes-online-shopping-for-a-second-day-due-to-cyberattack-7252575-Dec2026/",
+          "title": "Australia’s biggest grocer closes online shopping for a second day due to cyberattack",
+          "url": "https://www.thejournal.ie/australias-biggest-grocer-closes-online-shopping-for-a-second-day-due-to-cyberattack-7252575-Dec2026/",
+          "summary": "Australia’s minister for home affairs said the attacks were part of a global rise in AI-enabled hacking.",
+          "published": "2026-12-09T07:42:00.000Z",
+          "source": "journal",
+          "kind": "news",
+          "topic": "Cyber security"
+        }
+      ]
     },
     "rte": {
       "id": "rte",
@@ -543,8 +554,8 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-09T00:21:49.597Z",
-      "fetchedAt": "2026-12-09T00:21:49.597Z",
+      "checkedAt": "2026-12-09T11:49:17.989Z",
+      "fetchedAt": "2026-12-09T11:49:17.989Z",
       "items": []
     }
   }

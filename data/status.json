@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T11:49:17.989Z",
+  "generatedAt": "2026-12-10T02:54:12.422Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-09T11:49:17.989Z",
-      "fetchedAt": "2026-12-09T11:49:17.989Z",
+      "checkedAt": "2026-12-10T02:54:12.422Z",
+      "fetchedAt": "2026-12-10T02:54:12.422Z",
       "items": []
     },
     "ncsc": {
@@ -20,9 +20,29 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-09T11:49:17.989Z",
-      "fetchedAt": "2026-12-09T11:49:17.989Z",
+      "checkedAt": "2026-12-10T02:54:12.422Z",
+      "fetchedAt": "2026-12-10T02:54:12.422Z",
       "items": [
+        {
+          "id": "https://www.ncsc.gov.ie/pdfs/2612090318_CVE-2026-145717.pdf",
+          "title": "Critical Vulnerability in F5 BIG-IP (CVE-2026-145717)",
+          "url": "https://www.ncsc.gov.ie/pdfs/2612090318_CVE-2026-145717.pdf",
+          "summary": "",
+          "published": "2026-12-09T00:00:00.000Z",
+          "source": "ncsc",
+          "kind": "cyber",
+          "topic": "Cyber security"
+        },
+        {
+          "id": "https://www.ncsc.gov.ie/pdfs/2612090276_CVE-2026-142748.pdf",
+          "title": "Critical Vulnerability Microsoft .NET (CVE-2026-142748)",
+          "url": "https://www.ncsc.gov.ie/pdfs/2612090276_CVE-2026-142748.pdf",
+          "summary": "",
+          "published": "2026-12-09T00:00:00.000Z",
+          "source": "ncsc",
+          "kind": "cyber",
+          "topic": "Cyber security"
+        },
         {
           "id": "https://www.ncsc.gov.ie/pdfs/2612080333_CVE-2026-125690.pdf",
           "title": "Critical Vulnerability in TeamViewer (CVE-2026-125690)",
@@ -502,26 +522,6 @@
           "source": "ncsc",
           "kind": "cyber",
           "topic": "Cyber security"
-        },
-        {
-          "id": "https://www.ncsc.gov.ie/pdfs/2607210267_CVE-2026-2701_CVE-2026-2699.pdf",
-          "title": "Critical Vulnerbilities in Progress: ShareFile Storage Zones Controller (CVE-2026-2701 and CVE-2026-2699)",
-          "url": "https://www.ncsc.gov.ie/pdfs/2607210267_CVE-2026-2701_CVE-2026-2699.pdf",
-          "summary": "",
-          "published": "2026-07-22T00:00:00.000Z",
-          "source": "ncsc",
-          "kind": "cyber",
-          "topic": "Cyber security"
-        },
-        {
-          "id": "https://www.ncsc.gov.ie/pdfs/2607200215_CVE-2026-53565_CVE-2026-53566.pdf",
-          "title": "Vulnerabilites in Citrix Secure Access Client for Windows and Citrix Endpoint Analysis Client for Windows",
-          "url": "https://www.ncsc.gov.ie/pdfs/2607200215_CVE-2026-53565_CVE-2026-53566.pdf",
-          "summary": "",
-          "published": "2026-07-20T00:00:00.000Z",
-          "source": "ncsc",
-          "kind": "cyber",
-          "topic": "Cyber security"
         }
       ]
     },
@@ -532,18 +532,28 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-09T11:49:17.989Z",
-      "fetchedAt": "2026-12-09T11:49:17.989Z",
+      "checkedAt": "2026-12-10T02:54:12.422Z",
+      "fetchedAt": "2026-12-10T02:54:12.422Z",
       "items": [
         {
-          "id": "https://www.thejournal.ie/australias-biggest-grocer-closes-online-shopping-for-a-second-day-due-to-cyberattack-7252575-Dec2026/",
-          "title": "Australia’s biggest grocer closes online shopping for a second day due to cyberattack",
-          "url": "https://www.thejournal.ie/australias-biggest-grocer-closes-online-shopping-for-a-second-day-due-to-cyberattack-7252575-Dec2026/",
-          "summary": "Australia’s minister for home affairs said the attacks were part of a global rise in AI-enabled hacking.",
-          "published": "2026-12-09T07:42:00.000Z",
+          "id": "https://www.thejournal.ie/loyalty-penalty-energy-bills-competition-consumer-protection-commission-7253553-Dec2026/",
+          "title": "‘Loyalty penalty’ on energy bills among radical ideas to force down gas and electricity costs",
+          "url": "https://www.thejournal.ie/loyalty-penalty-energy-bills-competition-consumer-protection-commission-7253553-Dec2026/",
+          "summary": "The Competition and Consumer Protection Commission is seeking feedback on its proposals aimed at lowering people’s bills.",
+          "published": "2026-12-10T00:05:20.000Z",
           "source": "journal",
           "kind": "news",
-          "topic": "Cyber security"
+          "topic": "Service disruption"
+        },
+        {
+          "id": "https://www.thejournal.ie/outbreak-bird-flu-commercial-poultry-flock-cavan-7253498-Dec2026/",
+          "title": "Outbreak of bird flu confirmed in commercial poultry flock in Co Cavan",
+          "url": "https://www.thejournal.ie/outbreak-bird-flu-commercial-poultry-flock-cavan-7253498-Dec2026/",
+          "summary": "Minister for Agriculture Martin Heydon said a 3km protection zone and a 10km surveillance zone have been put in place around the site.",
+          "published": "2026-12-09T16:48:00.000Z",
+          "source": "journal",
+          "kind": "news",
+          "topic": "Public health"
         }
       ]
     },
@@ -554,9 +564,20 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-09T11:49:17.989Z",
-      "fetchedAt": "2026-12-09T11:49:17.989Z",
-      "items": []
+      "checkedAt": "2026-12-10T02:54:12.422Z",
+      "fetchedAt": "2026-12-10T02:54:12.422Z",
+      "items": [
+        {
+          "id": "https://www.rte.ie/news/ulster/2026/1209/1602344-bird-flu/",
+          "title": "Outbreak of bird flu on Co Cavan poultry farm",
+          "url": "https://www.rte.ie/news/ulster/2026/1209/1602344-bird-flu/",
+          "summary": "The first outbreak of avian influenza, or bird flu, on a commercial poultry farm in the country this year has been confirmed in Co Cavan.",
+          "published": "2026-12-09T16:10:01.000Z",
+          "source": "rte",
+          "kind": "news",
+          "topic": "Public health"
+        }
+      ]
     }
   }
 }

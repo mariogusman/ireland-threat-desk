@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T02:54:12.422Z",
+  "generatedAt": "2026-12-10T17:58:30.774Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-10T02:54:12.422Z",
-      "fetchedAt": "2026-12-10T02:54:12.422Z",
+      "checkedAt": "2026-12-10T17:58:30.774Z",
+      "fetchedAt": "2026-12-10T17:58:30.774Z",
       "items": []
     },
     "ncsc": {
@@ -20,8 +20,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-10T02:54:12.422Z",
-      "fetchedAt": "2026-12-10T02:54:12.422Z",
+      "checkedAt": "2026-12-10T17:58:30.774Z",
+      "fetchedAt": "2026-12-10T17:58:30.774Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/2612090318_CVE-2026-145717.pdf",
@@ -532,8 +532,8 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-10T02:54:12.422Z",
-      "fetchedAt": "2026-12-10T02:54:12.422Z",
+      "checkedAt": "2026-12-10T17:58:30.774Z",
+      "fetchedAt": "2026-12-10T17:58:30.774Z",
       "items": [
         {
           "id": "https://www.thejournal.ie/loyalty-penalty-energy-bills-competition-consumer-protection-commission-7253553-Dec2026/",
@@ -544,16 +544,6 @@
           "source": "journal",
           "kind": "news",
           "topic": "Service disruption"
-        },
-        {
-          "id": "https://www.thejournal.ie/outbreak-bird-flu-commercial-poultry-flock-cavan-7253498-Dec2026/",
-          "title": "Outbreak of bird flu confirmed in commercial poultry flock in Co Cavan",
-          "url": "https://www.thejournal.ie/outbreak-bird-flu-commercial-poultry-flock-cavan-7253498-Dec2026/",
-          "summary": "Minister for Agriculture Martin Heydon said a 3km protection zone and a 10km surveillance zone have been put in place around the site.",
-          "published": "2026-12-09T16:48:00.000Z",
-          "source": "journal",
-          "kind": "news",
-          "topic": "Public health"
         }
       ]
     },
@@ -564,8 +554,8 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-10T02:54:12.422Z",
-      "fetchedAt": "2026-12-10T02:54:12.422Z",
+      "checkedAt": "2026-12-10T17:58:30.774Z",
+      "fetchedAt": "2026-12-10T17:58:30.774Z",
       "items": [
         {
           "id": "https://www.rte.ie/news/ulster/2026/1209/1602344-bird-flu/",

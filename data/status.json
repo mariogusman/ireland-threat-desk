@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T17:58:30.774Z",
+  "generatedAt": "2026-12-11T09:08:30.455Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-10T17:58:30.774Z",
-      "fetchedAt": "2026-12-10T17:58:30.774Z",
+      "checkedAt": "2026-12-11T09:08:30.455Z",
+      "fetchedAt": "2026-12-11T09:08:30.455Z",
       "items": []
     },
     "ncsc": {
@@ -20,9 +20,19 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-10T17:58:30.774Z",
-      "fetchedAt": "2026-12-10T17:58:30.774Z",
+      "checkedAt": "2026-12-11T09:08:30.455Z",
+      "fetchedAt": "2026-12-11T09:08:30.455Z",
       "items": [
+        {
+          "id": "https://www.ncsc.gov.ie/pdfs/2612100352_CVE-2026-105519.pdf",
+          "title": "Critical Vulnerability in Microsoft IIS (CVE-2026-105519)",
+          "url": "https://www.ncsc.gov.ie/pdfs/2612100352_CVE-2026-105519.pdf",
+          "summary": "",
+          "published": "2026-12-10T00:00:00.000Z",
+          "source": "ncsc",
+          "kind": "cyber",
+          "topic": "Cyber security"
+        },
         {
           "id": "https://www.ncsc.gov.ie/pdfs/2612090318_CVE-2026-145717.pdf",
           "title": "Critical Vulnerability in F5 BIG-IP (CVE-2026-145717)",
@@ -512,16 +522,6 @@
           "source": "ncsc",
           "kind": "cyber",
           "topic": "Cyber security"
-        },
-        {
-          "id": "https://www.ncsc.gov.ie/pdfs/2607290226_CVE-2026-16723.pdf",
-          "title": "Critical vulnerability exists in Fastjson (CVE-2026-16723)",
-          "url": "https://www.ncsc.gov.ie/pdfs/2607290226_CVE-2026-16723.pdf",
-          "summary": "",
-          "published": "2026-07-29T00:00:00.000Z",
-          "source": "ncsc",
-          "kind": "cyber",
-          "topic": "Cyber security"
         }
       ]
     },
@@ -532,20 +532,9 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-10T17:58:30.774Z",
-      "fetchedAt": "2026-12-10T17:58:30.774Z",
-      "items": [
-        {
-          "id": "https://www.thejournal.ie/loyalty-penalty-energy-bills-competition-consumer-protection-commission-7253553-Dec2026/",
-          "title": "‘Loyalty penalty’ on energy bills among radical ideas to force down gas and electricity costs",
-          "url": "https://www.thejournal.ie/loyalty-penalty-energy-bills-competition-consumer-protection-commission-7253553-Dec2026/",
-          "summary": "The Competition and Consumer Protection Commission is seeking feedback on its proposals aimed at lowering people’s bills.",
-          "published": "2026-12-10T00:05:20.000Z",
-          "source": "journal",
-          "kind": "news",
-          "topic": "Service disruption"
-        }
-      ]
+      "checkedAt": "2026-12-11T09:08:30.455Z",
+      "fetchedAt": "2026-12-11T09:08:30.455Z",
+      "items": []
     },
     "rte": {
       "id": "rte",
@@ -554,8 +543,8 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-10T17:58:30.774Z",
-      "fetchedAt": "2026-12-10T17:58:30.774Z",
+      "checkedAt": "2026-12-11T09:08:30.455Z",
+      "fetchedAt": "2026-12-11T09:08:30.455Z",
       "items": [
         {
           "id": "https://www.rte.ie/news/ulster/2026/1209/1602344-bird-flu/",

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T09:08:30.455Z",
+  "generatedAt": "2026-12-12T02:41:12.501Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-11T09:08:30.455Z",
-      "fetchedAt": "2026-12-11T09:08:30.455Z",
+      "checkedAt": "2026-12-12T02:41:12.501Z",
+      "fetchedAt": "2026-12-12T02:41:12.501Z",
       "items": []
     },
     "ncsc": {
@@ -20,9 +20,49 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-11T09:08:30.455Z",
-      "fetchedAt": "2026-12-11T09:08:30.455Z",
+      "checkedAt": "2026-12-12T02:41:12.501Z",
+      "fetchedAt": "2026-12-12T02:41:12.501Z",
       "items": [
+        {
+          "id": "https://www.ncsc.gov.ie/pdfs/2612110324_CVE-2026-126124.pdf",
+          "title": "Critical Vulnerability in Ivanti ITSM (CVE-2026-131530)",
+          "url": "https://www.ncsc.gov.ie/pdfs/2612110324_CVE-2026-126124.pdf",
+          "summary": "",
+          "published": "2026-12-11T00:00:00.000Z",
+          "source": "ncsc",
+          "kind": "cyber",
+          "topic": "Cyber security"
+        },
+        {
+          "id": "https://www.ncsc.gov.ie/pdfs/2612110249_CVE-2026-131530.pdf",
+          "title": "Vulnerability in Cisco Secure Email (CVE-2026-131530)",
+          "url": "https://www.ncsc.gov.ie/pdfs/2612110249_CVE-2026-131530.pdf",
+          "summary": "",
+          "published": "2026-12-11T00:00:00.000Z",
+          "source": "ncsc",
+          "kind": "cyber",
+          "topic": "Cyber security"
+        },
+        {
+          "id": "https://www.ncsc.gov.ie/pdfs/2612110248_CVE-2026-0342.pdf",
+          "title": "Vulnerability in Palo Alto Networks PAN-OS (CVE-2026-0342)",
+          "url": "https://www.ncsc.gov.ie/pdfs/2612110248_CVE-2026-0342.pdf",
+          "summary": "",
+          "published": "2026-12-11T00:00:00.000Z",
+          "source": "ncsc",
+          "kind": "cyber",
+          "topic": "Cyber security"
+        },
+        {
+          "id": "https://www.ncsc.gov.ie/pdfs/2612100340_CVE-2026-142748.pdf",
+          "title": "Critical Vulnerability Microsoft .NET (CVE-2026-142748-Updated)",
+          "url": "https://www.ncsc.gov.ie/pdfs/2612100340_CVE-2026-142748.pdf",
+          "summary": "",
+          "published": "2026-12-09T00:00:00.000Z",
+          "source": "ncsc",
+          "kind": "cyber",
+          "topic": "Cyber security"
+        },
         {
           "id": "https://www.ncsc.gov.ie/pdfs/2612100352_CVE-2026-105519.pdf",
           "title": "Critical Vulnerability in Microsoft IIS (CVE-2026-105519)",
@@ -482,46 +522,6 @@
           "source": "ncsc",
           "kind": "cyber",
           "topic": "Cyber security"
-        },
-        {
-          "id": "https://www.ncsc.gov.ie/pdfs/2608250238_CVE-2026-19598.pdf",
-          "title": "Critical Vulnerability exists in Wordpress Plugin: Pods – Custom Content Types and Fields (CVE-2026-19598)",
-          "url": "https://www.ncsc.gov.ie/pdfs/2608250238_CVE-2026-19598.pdf",
-          "summary": "",
-          "published": "2026-08-25T00:00:00.000Z",
-          "source": "ncsc",
-          "kind": "cyber",
-          "topic": "Cyber security"
-        },
-        {
-          "id": "https://www.ncsc.gov.ie/pdfs/2608180217_CVE-2026-73570_Zimbra.pdf",
-          "title": "Serious vulnerability exists in Zimbra Collaboration (CVE-2026-73570)",
-          "url": "https://www.ncsc.gov.ie/pdfs/2608180217_CVE-2026-73570_Zimbra.pdf",
-          "summary": "",
-          "published": "2026-08-18T00:00:00.000Z",
-          "source": "ncsc",
-          "kind": "cyber",
-          "topic": "Cyber security"
-        },
-        {
-          "id": "https://www.ncsc.gov.ie/pdfs/2608170215_CVE-2026-8452.pdf",
-          "title": "Critical vulnerability exists in Netscaler (CVE-2026-8452)",
-          "url": "https://www.ncsc.gov.ie/pdfs/2608170215_CVE-2026-8452.pdf",
-          "summary": "",
-          "published": "2026-08-17T00:00:00.000Z",
-          "source": "ncsc",
-          "kind": "cyber",
-          "topic": "Cyber security"
-        },
-        {
-          "id": "https://www.ncsc.gov.ie/pdfs/2608140221_CVE-2026-59310.pdf",
-          "title": "Critical vulnerability exists in VMware (CVE-2026-59310)",
-          "url": "https://www.ncsc.gov.ie/pdfs/2608140221_CVE-2026-59310.pdf",
-          "summary": "",
-          "published": "2026-08-14T00:00:00.000Z",
-          "source": "ncsc",
-          "kind": "cyber",
-          "topic": "Cyber security"
         }
       ]
     },
@@ -532,9 +532,20 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-11T09:08:30.455Z",
-      "fetchedAt": "2026-12-11T09:08:30.455Z",
-      "items": []
+      "checkedAt": "2026-12-12T02:41:12.501Z",
+      "fetchedAt": "2026-12-12T02:41:12.501Z",
+      "items": [
+        {
+          "id": "https://www.thejournal.ie/ryanair-data-breach-7255947-Dec2026/",
+          "title": "Around 500,000 Ryanair passengers impacted in data breach",
+          "url": "https://www.thejournal.ie/ryanair-data-breach-7255947-Dec2026/",
+          "summary": "The airline said the breach did not impact passenger’s payment information.",
+          "published": "2026-12-11T18:49:01.000Z",
+          "source": "journal",
+          "kind": "news",
+          "topic": "Cyber security"
+        }
+      ]
     },
     "rte": {
       "id": "rte",
@@ -543,18 +554,28 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-11T09:08:30.455Z",
-      "fetchedAt": "2026-12-11T09:08:30.455Z",
+      "checkedAt": "2026-12-12T02:41:12.501Z",
+      "fetchedAt": "2026-12-12T02:41:12.501Z",
       "items": [
         {
-          "id": "https://www.rte.ie/news/ulster/2026/1209/1602344-bird-flu/",
-          "title": "Outbreak of bird flu on Co Cavan poultry farm",
-          "url": "https://www.rte.ie/news/ulster/2026/1209/1602344-bird-flu/",
-          "summary": "The first outbreak of avian influenza, or bird flu, on a commercial poultry farm in the country this year has been confirmed in Co Cavan.",
-          "published": "2026-12-09T16:10:01.000Z",
+          "id": "https://www.rte.ie/news/ireland/2026/1211/1602644-ryanair-data-breach-customers/",
+          "title": "Data breach impacts 500k customers - Ryanair",
+          "url": "https://www.rte.ie/news/ireland/2026/1211/1602644-ryanair-data-breach-customers/",
+          "summary": "⁠A data ⁠breach at a third-party payment service ‌provider ⁠has affected ‌the personal data ⁠of ‌about 500,000 Ryanair customers, the airline has said.",
+          "published": "2026-12-11T18:34:56.000Z",
           "source": "rte",
           "kind": "news",
-          "topic": "Public health"
+          "topic": "Cyber security"
+        },
+        {
+          "id": "https://www.rte.ie/news/2026/1211/1602656-boots-cyber-incident/",
+          "title": "Boots Online Doctor data compromised in cyber incident",
+          "url": "https://www.rte.ie/news/2026/1211/1602656-boots-cyber-incident/",
+          "summary": "Some users of the Boots Online Doctor service have been informed their health information may have been accessed in a cyber incident.",
+          "published": "2026-12-11T20:42:29.000Z",
+          "source": "rte",
+          "kind": "news",
+          "topic": "Cyber security"
         }
       ]
     }

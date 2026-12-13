@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T07:00:50.334Z",
+  "generatedAt": "2026-12-13T22:46:20.829Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-13T07:00:50.334Z",
-      "fetchedAt": "2026-12-13T07:00:50.334Z",
+      "checkedAt": "2026-12-13T22:46:20.829Z",
+      "fetchedAt": "2026-12-13T22:46:20.829Z",
       "items": []
     },
     "ncsc": {
@@ -20,8 +20,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-13T07:00:50.334Z",
-      "fetchedAt": "2026-12-13T07:00:50.334Z",
+      "checkedAt": "2026-12-13T22:46:20.829Z",
+      "fetchedAt": "2026-12-13T22:46:20.829Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/2612110324_CVE-2026-126124.pdf",
@@ -532,9 +532,20 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-13T07:00:50.334Z",
-      "fetchedAt": "2026-12-13T07:00:50.334Z",
-      "items": []
+      "checkedAt": "2026-12-13T22:46:20.829Z",
+      "fetchedAt": "2026-12-13T22:46:20.829Z",
+      "items": [
+        {
+          "id": "https://www.thejournal.ie/alsaa-dublin-airport-7257401-Dec2026/",
+          "title": "Operators behind shuttered leisure centre near Dublin Airport urged to publish safety reports",
+          "url": "https://www.thejournal.ie/alsaa-dublin-airport-7257401-Dec2026/",
+          "summary": "ALSAA closed on Friday, with the contents of health and safety reports cited as the reason behind the closure.",
+          "published": "2026-12-13T18:05:11.000Z",
+          "source": "journal",
+          "kind": "news",
+          "topic": "Travel disruption"
+        }
+      ]
     },
     "rte": {
       "id": "rte",
@@ -543,8 +554,8 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-13T07:00:50.334Z",
-      "fetchedAt": "2026-12-13T07:00:50.334Z",
+      "checkedAt": "2026-12-13T22:46:20.829Z",
+      "fetchedAt": "2026-12-13T22:46:20.829Z",
       "items": [
         {
           "id": "https://www.rte.ie/news/ireland/2026/1211/1602644-ryanair-data-breach-customers/",

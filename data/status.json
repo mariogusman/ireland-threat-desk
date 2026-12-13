@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T17:24:04.862Z",
+  "generatedAt": "2026-12-13T07:00:50.334Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-12T17:24:04.862Z",
-      "fetchedAt": "2026-12-12T17:24:04.862Z",
+      "checkedAt": "2026-12-13T07:00:50.334Z",
+      "fetchedAt": "2026-12-13T07:00:50.334Z",
       "items": []
     },
     "ncsc": {
@@ -20,8 +20,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-12T17:24:04.862Z",
-      "fetchedAt": "2026-12-12T17:24:04.862Z",
+      "checkedAt": "2026-12-13T07:00:50.334Z",
+      "fetchedAt": "2026-12-13T07:00:50.334Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/2612110324_CVE-2026-126124.pdf",
@@ -532,20 +532,9 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-12T17:24:04.862Z",
-      "fetchedAt": "2026-12-12T17:24:04.862Z",
-      "items": [
-        {
-          "id": "https://www.thejournal.ie/ryanair-data-breach-7255947-Dec2026/",
-          "title": "Around 500,000 Ryanair passengers impacted in data breach",
-          "url": "https://www.thejournal.ie/ryanair-data-breach-7255947-Dec2026/",
-          "summary": "The airline said the breach did not impact passenger’s payment information.",
-          "published": "2026-12-11T18:49:01.000Z",
-          "source": "journal",
-          "kind": "news",
-          "topic": "Cyber security"
-        }
-      ]
+      "checkedAt": "2026-12-13T07:00:50.334Z",
+      "fetchedAt": "2026-12-13T07:00:50.334Z",
+      "items": []
     },
     "rte": {
       "id": "rte",
@@ -554,8 +543,8 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-12T17:24:04.862Z",
-      "fetchedAt": "2026-12-12T17:24:04.862Z",
+      "checkedAt": "2026-12-13T07:00:50.334Z",
+      "fetchedAt": "2026-12-13T07:00:50.334Z",
       "items": [
         {
           "id": "https://www.rte.ie/news/ireland/2026/1211/1602644-ryanair-data-breach-customers/",

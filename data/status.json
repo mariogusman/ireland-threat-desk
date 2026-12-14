@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T22:46:20.829Z",
+  "generatedAt": "2026-12-14T10:17:10.890Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-13T22:46:20.829Z",
-      "fetchedAt": "2026-12-13T22:46:20.829Z",
+      "checkedAt": "2026-12-14T10:17:10.890Z",
+      "fetchedAt": "2026-12-14T10:17:10.890Z",
       "items": []
     },
     "ncsc": {
@@ -20,8 +20,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-13T22:46:20.829Z",
-      "fetchedAt": "2026-12-13T22:46:20.829Z",
+      "checkedAt": "2026-12-14T10:17:10.890Z",
+      "fetchedAt": "2026-12-14T10:17:10.890Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/2612110324_CVE-2026-126124.pdf",
@@ -532,9 +532,19 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-13T22:46:20.829Z",
-      "fetchedAt": "2026-12-13T22:46:20.829Z",
+      "checkedAt": "2026-12-14T10:17:10.890Z",
+      "fetchedAt": "2026-12-14T10:17:10.890Z",
       "items": [
+        {
+          "id": "https://www.thejournal.ie/trinity-college-cyber-incident-7257685-Dec2026/",
+          "title": "Trinity College hit with cyber incident over the weekend",
+          "url": "https://www.thejournal.ie/trinity-college-cyber-incident-7257685-Dec2026/",
+          "summary": "The university said the incident has now been largely contained.",
+          "published": "2026-12-14T08:20:24.000Z",
+          "source": "journal",
+          "kind": "news",
+          "topic": "Cyber security"
+        },
         {
           "id": "https://www.thejournal.ie/alsaa-dublin-airport-7257401-Dec2026/",
           "title": "Operators behind shuttered leisure centre near Dublin Airport urged to publish safety reports",
@@ -554,8 +564,8 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-13T22:46:20.829Z",
-      "fetchedAt": "2026-12-13T22:46:20.829Z",
+      "checkedAt": "2026-12-14T10:17:10.890Z",
+      "fetchedAt": "2026-12-14T10:17:10.890Z",
       "items": [
         {
           "id": "https://www.rte.ie/news/ireland/2026/1211/1602644-ryanair-data-breach-customers/",

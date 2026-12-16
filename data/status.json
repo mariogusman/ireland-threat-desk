@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T14:55:24.670Z",
+  "generatedAt": "2026-12-16T22:36:32.333Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,9 +9,23 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-16T14:55:24.670Z",
-      "fetchedAt": "2026-12-16T14:55:24.670Z",
-      "items": []
+      "checkedAt": "2026-12-16T22:36:32.333Z",
+      "fetchedAt": "2026-12-16T22:36:32.333Z",
+      "items": [
+        {
+          "id": "2.49.0.1.372.0.261216181030.ac56a918-b11a-42fb-a859-293b45768949",
+          "title": "Status Yellow - Rain warning for Kerry",
+          "description": "Heavy rain expected, especially over high ground. Be aware of potential impacts: Difficult travelling conditions Localised flooding possible",
+          "level": "yellow",
+          "types": [
+            "Rain"
+          ],
+          "onset": "2026-12-17T08:00:00+00:00",
+          "expiry": "2026-12-17T14:00:00+00:00",
+          "issued": "2026-12-16T18:10:30.471682+00:00",
+          "url": "https://www.met.ie/warnings-today.html"
+        }
+      ]
     },
     "ncsc": {
       "id": "ncsc",
@@ -20,9 +34,19 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-16T14:55:24.670Z",
-      "fetchedAt": "2026-12-16T14:55:24.670Z",
+      "checkedAt": "2026-12-16T22:36:32.333Z",
+      "fetchedAt": "2026-12-16T22:36:32.333Z",
       "items": [
+        {
+          "id": "https://www.ncsc.gov.ie/pdfs/2612160270_CVE-2026-131524.pdf",
+          "title": "Critical Vulnerability in Cisco Secure Firewall Adaptive Security Appliance & Secure Firewall Threat Defense Software VPN Web Server (CVE-2026-131524)",
+          "url": "https://www.ncsc.gov.ie/pdfs/2612160270_CVE-2026-131524.pdf",
+          "summary": "",
+          "published": "2026-12-16T00:00:00.000Z",
+          "source": "ncsc",
+          "kind": "cyber",
+          "topic": "Cyber security"
+        },
         {
           "id": "https://www.ncsc.gov.ie/pdfs/2612150283_CVE-2026-151937.pdf",
           "title": "Critical Vulnerability in DrayTek (CVE-2026-151937)",
@@ -512,16 +536,6 @@
           "source": "ncsc",
           "kind": "cyber",
           "topic": "Cyber security"
-        },
-        {
-          "id": "https://www.ncsc.gov.ie/pdfs/2608250239_CVE-2026-74480.pdf",
-          "title": "Critical Linux Kernel Network Bridge Vulnerability (CVE-2026-74480)",
-          "url": "https://www.ncsc.gov.ie/pdfs/2608250239_CVE-2026-74480.pdf",
-          "summary": "",
-          "published": "2026-08-25T00:00:00.000Z",
-          "source": "ncsc",
-          "kind": "cyber",
-          "topic": "Cyber security"
         }
       ]
     },
@@ -532,8 +546,8 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-16T14:55:24.670Z",
-      "fetchedAt": "2026-12-16T14:55:24.670Z",
+      "checkedAt": "2026-12-16T22:36:32.333Z",
+      "fetchedAt": "2026-12-16T22:36:32.333Z",
       "items": []
     },
     "rte": {
@@ -543,8 +557,8 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-16T14:55:24.670Z",
-      "fetchedAt": "2026-12-16T14:55:24.670Z",
+      "checkedAt": "2026-12-16T22:36:32.333Z",
+      "fetchedAt": "2026-12-16T22:36:32.333Z",
       "items": []
     }
   }

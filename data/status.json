@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T03:40:20.534Z",
+  "generatedAt": "2026-12-16T14:55:24.670Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-16T03:40:20.534Z",
-      "fetchedAt": "2026-12-16T03:40:20.534Z",
+      "checkedAt": "2026-12-16T14:55:24.670Z",
+      "fetchedAt": "2026-12-16T14:55:24.670Z",
       "items": []
     },
     "ncsc": {
@@ -20,8 +20,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-16T03:40:20.534Z",
-      "fetchedAt": "2026-12-16T03:40:20.534Z",
+      "checkedAt": "2026-12-16T14:55:24.670Z",
+      "fetchedAt": "2026-12-16T14:55:24.670Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/2612150283_CVE-2026-151937.pdf",
@@ -532,20 +532,9 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-16T03:40:20.534Z",
-      "fetchedAt": "2026-12-16T03:40:20.534Z",
-      "items": [
-        {
-          "id": "https://www.thejournal.ie/brown-thomas-arnotts-data-breach-customers-7259512-Dec2026/",
-          "title": "Brown Thomas and Arnotts warn of scam messages after customer information accessed in data breach",
-          "url": "https://www.thejournal.ie/brown-thomas-arnotts-data-breach-customers-7259512-Dec2026/",
-          "summary": "Names, email addresses and order details may have been accessed, but the retailers said payment details and passwords were not affected.",
-          "published": "2026-12-15T16:19:21.000Z",
-          "source": "journal",
-          "kind": "news",
-          "topic": "Cyber security"
-        }
-      ]
+      "checkedAt": "2026-12-16T14:55:24.670Z",
+      "fetchedAt": "2026-12-16T14:55:24.670Z",
+      "items": []
     },
     "rte": {
       "id": "rte",
@@ -554,8 +543,8 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-16T03:40:20.534Z",
-      "fetchedAt": "2026-12-16T03:40:20.534Z",
+      "checkedAt": "2026-12-16T14:55:24.670Z",
+      "fetchedAt": "2026-12-16T14:55:24.670Z",
       "items": []
     }
   }

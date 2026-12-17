@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T22:36:32.333Z",
+  "generatedAt": "2026-12-17T02:52:08.290Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-16T22:36:32.333Z",
-      "fetchedAt": "2026-12-16T22:36:32.333Z",
+      "checkedAt": "2026-12-17T02:52:08.290Z",
+      "fetchedAt": "2026-12-17T02:52:08.290Z",
       "items": [
         {
           "id": "2.49.0.1.372.0.261216181030.ac56a918-b11a-42fb-a859-293b45768949",
@@ -34,8 +34,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-16T22:36:32.333Z",
-      "fetchedAt": "2026-12-16T22:36:32.333Z",
+      "checkedAt": "2026-12-17T02:52:08.290Z",
+      "fetchedAt": "2026-12-17T02:52:08.290Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/2612160270_CVE-2026-131524.pdf",
@@ -546,8 +546,8 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-16T22:36:32.333Z",
-      "fetchedAt": "2026-12-16T22:36:32.333Z",
+      "checkedAt": "2026-12-17T02:52:08.290Z",
+      "fetchedAt": "2026-12-17T02:52:08.290Z",
       "items": []
     },
     "rte": {
@@ -557,8 +557,8 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-16T22:36:32.333Z",
-      "fetchedAt": "2026-12-16T22:36:32.333Z",
+      "checkedAt": "2026-12-17T02:52:08.290Z",
+      "fetchedAt": "2026-12-17T02:52:08.290Z",
       "items": []
     }
   }

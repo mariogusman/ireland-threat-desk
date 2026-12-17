@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T16:06:05.678Z",
+  "generatedAt": "2026-12-17T20:32:24.802Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-17T16:06:05.678Z",
-      "fetchedAt": "2026-12-17T16:06:05.678Z",
+      "checkedAt": "2026-12-17T20:32:24.802Z",
+      "fetchedAt": "2026-12-17T20:32:24.802Z",
       "items": []
     },
     "ncsc": {
@@ -20,8 +20,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-17T16:06:05.678Z",
-      "fetchedAt": "2026-12-17T16:06:05.678Z",
+      "checkedAt": "2026-12-17T20:32:24.802Z",
+      "fetchedAt": "2026-12-17T20:32:24.802Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/2612170301_CVE-2026-151754.pdf",
@@ -532,9 +532,19 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-17T16:06:05.678Z",
-      "fetchedAt": "2026-12-17T16:06:05.678Z",
+      "checkedAt": "2026-12-17T20:32:24.802Z",
+      "fetchedAt": "2026-12-17T20:32:24.802Z",
       "items": [
+        {
+          "id": "https://www.thejournal.ie/irish-rail-delays-kildare-7262491-Dec2026/",
+          "title": "Irish Rail warns of delays of 90 minutes on services through Kildare",
+          "url": "https://www.thejournal.ie/irish-rail-delays-kildare-7262491-Dec2026/",
+          "summary": "It follows signal problems earlier.",
+          "published": "2026-12-17T17:50:14.000Z",
+          "source": "journal",
+          "kind": "news",
+          "topic": "Travel disruption"
+        },
         {
           "id": "https://www.thejournal.ie/status-yellow-rain-warning-issued-co-kerry-7261724-Dec2026/",
           "title": "Rain warning issued for Co Kerry with potential for localised flooding",
@@ -554,8 +564,8 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-17T16:06:05.678Z",
-      "fetchedAt": "2026-12-17T16:06:05.678Z",
+      "checkedAt": "2026-12-17T20:32:24.802Z",
+      "fetchedAt": "2026-12-17T20:32:24.802Z",
       "items": [
         {
           "id": "https://www.rte.ie/news/2026/1217/1603268-pac-cybersecurity/",

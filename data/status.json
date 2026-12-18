@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T05:07:34.363Z",
+  "generatedAt": "2026-12-18T11:30:22.079Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,9 +9,23 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-18T05:07:34.363Z",
-      "fetchedAt": "2026-12-18T05:07:34.363Z",
-      "items": []
+      "checkedAt": "2026-12-18T11:30:22.079Z",
+      "fetchedAt": "2026-12-18T11:30:22.079Z",
+      "items": [
+        {
+          "id": "2.49.0.1.372.0.261218104737.09171eb7-d414-4872-90ea-9d5404b98463",
+          "title": "Status Yellow - Wind warning for Clare, Donegal, Galway, Kerry, Mayo, Sligo",
+          "description": "Strong northerly winds, especially strong along coastal and exposed areas. Be aware of potential impacts: &bull; Debris, loose objects displaced &bull; Difficult travelling conditions",
+          "level": "yellow",
+          "types": [
+            "Wind"
+          ],
+          "onset": "2026-12-19T17:00:00+00:00",
+          "expiry": "2026-12-20T05:00:00+00:00",
+          "issued": "2026-12-18T10:47:37.721355+00:00",
+          "url": "https://www.met.ie/warnings-today.html"
+        }
+      ]
     },
     "ncsc": {
       "id": "ncsc",
@@ -20,8 +34,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-18T05:07:34.363Z",
-      "fetchedAt": "2026-12-18T05:07:34.363Z",
+      "checkedAt": "2026-12-18T11:30:22.079Z",
+      "fetchedAt": "2026-12-18T11:30:22.079Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/2612170301_CVE-2026-151754.pdf",
@@ -532,9 +546,19 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-18T05:07:34.363Z",
-      "fetchedAt": "2026-12-18T05:07:34.363Z",
+      "checkedAt": "2026-12-18T11:30:22.079Z",
+      "fetchedAt": "2026-12-18T11:30:22.079Z",
       "items": [
+        {
+          "id": "https://www.thejournal.ie/weather-forecast-47-7263187-Dec2026/",
+          "title": "Status Yellow wind warning issued for six counties on Saturday",
+          "url": "https://www.thejournal.ie/weather-forecast-47-7263187-Dec2026/",
+          "summary": "Met Éireann has warned of difficult travelling conditions.",
+          "published": "2026-12-18T11:25:06.000Z",
+          "source": "journal",
+          "kind": "news",
+          "topic": "Weather & flooding"
+        },
         {
           "id": "https://www.thejournal.ie/irish-rail-delays-kildare-7262491-Dec2026/",
           "title": "Irish Rail warns of delays of 90 minutes on services through Kildare",
@@ -554,8 +578,8 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-18T05:07:34.363Z",
-      "fetchedAt": "2026-12-18T05:07:34.363Z",
+      "checkedAt": "2026-12-18T11:30:22.079Z",
+      "fetchedAt": "2026-12-18T11:30:22.079Z",
       "items": [
         {
           "id": "https://www.rte.ie/news/2026/1217/1603268-pac-cybersecurity/",

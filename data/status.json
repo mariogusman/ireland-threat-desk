@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T11:30:22.079Z",
+  "generatedAt": "2026-12-18T16:56:37.265Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-18T11:30:22.079Z",
-      "fetchedAt": "2026-12-18T11:30:22.079Z",
+      "checkedAt": "2026-12-18T16:56:37.265Z",
+      "fetchedAt": "2026-12-18T16:56:37.265Z",
       "items": [
         {
           "id": "2.49.0.1.372.0.261218104737.09171eb7-d414-4872-90ea-9d5404b98463",
@@ -34,8 +34,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-18T11:30:22.079Z",
-      "fetchedAt": "2026-12-18T11:30:22.079Z",
+      "checkedAt": "2026-12-18T16:56:37.265Z",
+      "fetchedAt": "2026-12-18T16:56:37.265Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/2612170301_CVE-2026-151754.pdf",
@@ -546,9 +546,29 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-18T11:30:22.079Z",
-      "fetchedAt": "2026-12-18T11:30:22.079Z",
+      "checkedAt": "2026-12-18T16:56:37.265Z",
+      "fetchedAt": "2026-12-18T16:56:37.265Z",
       "items": [
+        {
+          "id": "https://www.thejournal.ie/irish-rail-delays-8-7263051-Dec2026/",
+          "title": "'More incidents than usual': Irish Rail responds to increased disruptions amid Christmas rush",
+          "url": "https://www.thejournal.ie/irish-rail-delays-8-7263051-Dec2026/",
+          "summary": "The network is ‘working to the absolute limits’ of capacity at one of the busiest times of the year.",
+          "published": "2026-12-18T15:20:44.000Z",
+          "source": "journal",
+          "kind": "news",
+          "topic": "Travel disruption"
+        },
+        {
+          "id": "https://www.thejournal.ie/ialpa-cork-airport-pilots-base-aer-lingus-7263244-Dec2026/",
+          "title": "Union concerned about ‘predetermined outcome’ over potential closure of Cork Airport pilot base",
+          "url": "https://www.thejournal.ie/ialpa-cork-airport-pilots-base-aer-lingus-7263244-Dec2026/",
+          "summary": "In a letter sent to Cork pilot representatives last week, Aer Lingus said pilots would face transferring to Dublin or taking severance if the base closes.",
+          "published": "2026-12-18T12:36:18.000Z",
+          "source": "journal",
+          "kind": "news",
+          "topic": "Travel disruption"
+        },
         {
           "id": "https://www.thejournal.ie/weather-forecast-47-7263187-Dec2026/",
           "title": "Status Yellow wind warning issued for six counties on Saturday",
@@ -558,16 +578,6 @@
           "source": "journal",
           "kind": "news",
           "topic": "Weather & flooding"
-        },
-        {
-          "id": "https://www.thejournal.ie/irish-rail-delays-kildare-7262491-Dec2026/",
-          "title": "Irish Rail warns of delays of 90 minutes on services through Kildare",
-          "url": "https://www.thejournal.ie/irish-rail-delays-kildare-7262491-Dec2026/",
-          "summary": "It follows signal problems earlier.",
-          "published": "2026-12-17T17:50:14.000Z",
-          "source": "journal",
-          "kind": "news",
-          "topic": "Travel disruption"
         }
       ]
     },
@@ -578,8 +588,8 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-18T11:30:22.079Z",
-      "fetchedAt": "2026-12-18T11:30:22.079Z",
+      "checkedAt": "2026-12-18T16:56:37.265Z",
+      "fetchedAt": "2026-12-18T16:56:37.265Z",
       "items": [
         {
           "id": "https://www.rte.ie/news/2026/1217/1603268-pac-cybersecurity/",

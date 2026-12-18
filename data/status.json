@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T23:55:36.869Z",
+  "generatedAt": "2026-12-18T05:07:34.363Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-17T23:55:36.869Z",
-      "fetchedAt": "2026-12-17T23:55:36.869Z",
+      "checkedAt": "2026-12-18T05:07:34.363Z",
+      "fetchedAt": "2026-12-18T05:07:34.363Z",
       "items": []
     },
     "ncsc": {
@@ -20,8 +20,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-17T23:55:36.869Z",
-      "fetchedAt": "2026-12-17T23:55:36.869Z",
+      "checkedAt": "2026-12-18T05:07:34.363Z",
+      "fetchedAt": "2026-12-18T05:07:34.363Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/2612170301_CVE-2026-151754.pdf",
@@ -532,8 +532,8 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-17T23:55:36.869Z",
-      "fetchedAt": "2026-12-17T23:55:36.869Z",
+      "checkedAt": "2026-12-18T05:07:34.363Z",
+      "fetchedAt": "2026-12-18T05:07:34.363Z",
       "items": [
         {
           "id": "https://www.thejournal.ie/irish-rail-delays-kildare-7262491-Dec2026/",
@@ -554,8 +554,8 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-17T23:55:36.869Z",
-      "fetchedAt": "2026-12-17T23:55:36.869Z",
+      "checkedAt": "2026-12-18T05:07:34.363Z",
+      "fetchedAt": "2026-12-18T05:07:34.363Z",
       "items": [
         {
           "id": "https://www.rte.ie/news/2026/1217/1603268-pac-cybersecurity/",

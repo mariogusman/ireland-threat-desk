@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T00:24:33.777Z",
+  "generatedAt": "2026-12-19T05:36:26.416Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-19T00:24:33.777Z",
-      "fetchedAt": "2026-12-19T00:24:33.777Z",
+      "checkedAt": "2026-12-19T05:36:26.416Z",
+      "fetchedAt": "2026-12-19T05:36:26.416Z",
       "items": [
         {
           "id": "2.49.0.1.372.0.261218104737.09171eb7-d414-4872-90ea-9d5404b98463",
@@ -34,8 +34,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-19T00:24:33.777Z",
-      "fetchedAt": "2026-12-19T00:24:33.777Z",
+      "checkedAt": "2026-12-19T05:36:26.416Z",
+      "fetchedAt": "2026-12-19T05:36:26.416Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/2612170301_CVE-2026-151754.pdf",
@@ -546,8 +546,8 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-19T00:24:33.777Z",
-      "fetchedAt": "2026-12-19T00:24:33.777Z",
+      "checkedAt": "2026-12-19T05:36:26.416Z",
+      "fetchedAt": "2026-12-19T05:36:26.416Z",
       "items": [
         {
           "id": "https://www.thejournal.ie/ms-readathon-says-donors-personal-information-and-card-details-were-accessed-in-data-breach-7264059-Dec2026/",
@@ -598,9 +598,19 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-19T00:24:33.777Z",
-      "fetchedAt": "2026-12-19T00:24:33.777Z",
+      "checkedAt": "2026-12-19T05:36:26.416Z",
+      "fetchedAt": "2026-12-19T05:36:26.416Z",
       "items": [
+        {
+          "id": "https://www.rte.ie/news/ireland/2026/1219/1603462-yellow-wind-warning/",
+          "title": "Yellow wind warnings for six western coastal counties",
+          "url": "https://www.rte.ie/news/ireland/2026/1219/1603462-yellow-wind-warning/",
+          "summary": "Met Éireann has issued yellow wind warnings for western coastal counties and for all Irish coasts over the weekend.",
+          "published": "2026-12-19T03:32:46.000Z",
+          "source": "rte",
+          "kind": "news",
+          "topic": "Weather & flooding"
+        },
         {
           "id": "https://www.rte.ie/news/2026/1217/1603268-pac-cybersecurity/",
           "title": "Significant rise in number of cybersecurity hacks - NCSC",

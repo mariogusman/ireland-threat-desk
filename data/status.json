@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T05:36:26.416Z",
+  "generatedAt": "2026-12-19T11:02:59.872Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,20 +9,33 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-19T05:36:26.416Z",
-      "fetchedAt": "2026-12-19T05:36:26.416Z",
+      "checkedAt": "2026-12-19T11:02:59.872Z",
+      "fetchedAt": "2026-12-19T11:02:59.872Z",
       "items": [
         {
-          "id": "2.49.0.1.372.0.261218104737.09171eb7-d414-4872-90ea-9d5404b98463",
+          "id": "2.49.0.1.372.0.261219084903.53010837-00b0-469f-abdf-0fe03e4f4ede",
           "title": "Status Yellow - Wind warning for Clare, Donegal, Galway, Kerry, Mayo, Sligo",
-          "description": "Strong northerly winds, especially strong along coastal and exposed areas. Be aware of potential impacts: &bull; Debris, loose objects displaced &bull; Difficult travelling conditions",
+          "description": "Strong northerly winds, especially strong along coastal and exposed areas. Be aware of potential impacts: &bull; Debris, loose objects displaced &bull; Difficult travelling conditions &bull; Large coastal waves",
           "level": "yellow",
           "types": [
             "Wind"
           ],
           "onset": "2026-12-19T17:00:00+00:00",
           "expiry": "2026-12-20T05:00:00+00:00",
-          "issued": "2026-12-18T10:47:37.721355+00:00",
+          "issued": "2026-12-19T08:49:03.146005+00:00",
+          "url": "https://www.met.ie/warnings-today.html"
+        },
+        {
+          "id": "2.49.0.1.372.0.261219085823.1edb197c-9021-43bb-a372-76304b81dff7",
+          "title": "Status Yellow - Wind warning for Cork, Waterford",
+          "description": "Strong and gusty northwesterly winds. Be aware of potential impacts: Debris, loose objects displaced Difficult driving and cycling conditions Some fallen trees, branches",
+          "level": "yellow",
+          "types": [
+            "Wind"
+          ],
+          "onset": "2026-12-19T21:00:00+00:00",
+          "expiry": "2026-12-20T09:00:00+00:00",
+          "issued": "2026-12-19T08:58:22.930423+00:00",
           "url": "https://www.met.ie/warnings-today.html"
         }
       ]
@@ -34,8 +47,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-19T05:36:26.416Z",
-      "fetchedAt": "2026-12-19T05:36:26.416Z",
+      "checkedAt": "2026-12-19T11:02:59.872Z",
+      "fetchedAt": "2026-12-19T11:02:59.872Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/2612170301_CVE-2026-151754.pdf",
@@ -546,9 +559,19 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-19T05:36:26.416Z",
-      "fetchedAt": "2026-12-19T05:36:26.416Z",
+      "checkedAt": "2026-12-19T11:02:59.872Z",
+      "fetchedAt": "2026-12-19T11:02:59.872Z",
       "items": [
+        {
+          "id": "https://www.thejournal.ie/met-eireann-wind-warning-2-7264365-Dec2026/",
+          "title": "Wind warnings issued for eight coastal counties this evening",
+          "url": "https://www.thejournal.ie/met-eireann-wind-warning-2-7264365-Dec2026/",
+          "summary": "Clare, Donegal, Galway, Kerry, Mayo, Sligo, Cork and Waterford will all be under a wind warning from this evening.",
+          "published": "2026-12-19T09:32:57.000Z",
+          "source": "journal",
+          "kind": "news",
+          "topic": "Weather & flooding"
+        },
         {
           "id": "https://www.thejournal.ie/ms-readathon-says-donors-personal-information-and-card-details-were-accessed-in-data-breach-7264059-Dec2026/",
           "title": "MS Readathon says donors' personal information and card details were accessed in data breach",
@@ -558,36 +581,6 @@
           "source": "journal",
           "kind": "news",
           "topic": "Cyber security"
-        },
-        {
-          "id": "https://www.thejournal.ie/irish-rail-delays-8-7263051-Dec2026/",
-          "title": "'More incidents than usual': Irish Rail responds to increased disruptions amid Christmas rush",
-          "url": "https://www.thejournal.ie/irish-rail-delays-8-7263051-Dec2026/",
-          "summary": "The network is ‘working to the absolute limits’ of capacity at one of the busiest times of the year.",
-          "published": "2026-12-18T15:20:44.000Z",
-          "source": "journal",
-          "kind": "news",
-          "topic": "Travel disruption"
-        },
-        {
-          "id": "https://www.thejournal.ie/ialpa-cork-airport-pilots-base-aer-lingus-7263244-Dec2026/",
-          "title": "Union concerned about ‘predetermined outcome’ over potential closure of Cork Airport pilot base",
-          "url": "https://www.thejournal.ie/ialpa-cork-airport-pilots-base-aer-lingus-7263244-Dec2026/",
-          "summary": "In a letter sent to Cork pilot representatives last week, Aer Lingus said pilots would face transferring to Dublin or taking severance if the base closes.",
-          "published": "2026-12-18T12:36:18.000Z",
-          "source": "journal",
-          "kind": "news",
-          "topic": "Travel disruption"
-        },
-        {
-          "id": "https://www.thejournal.ie/weather-forecast-47-7263187-Dec2026/",
-          "title": "Status Yellow wind warning issued for six counties on Saturday",
-          "url": "https://www.thejournal.ie/weather-forecast-47-7263187-Dec2026/",
-          "summary": "Met Éireann has warned of difficult travelling conditions.",
-          "published": "2026-12-18T11:25:06.000Z",
-          "source": "journal",
-          "kind": "news",
-          "topic": "Weather & flooding"
         }
       ]
     },
@@ -598,14 +591,14 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-19T05:36:26.416Z",
-      "fetchedAt": "2026-12-19T05:36:26.416Z",
+      "checkedAt": "2026-12-19T11:02:59.872Z",
+      "fetchedAt": "2026-12-19T11:02:59.872Z",
       "items": [
         {
           "id": "https://www.rte.ie/news/ireland/2026/1219/1603462-yellow-wind-warning/",
           "title": "Yellow wind warnings for six western coastal counties",
           "url": "https://www.rte.ie/news/ireland/2026/1219/1603462-yellow-wind-warning/",
-          "summary": "Met Éireann has issued yellow wind warnings for western coastal counties and for all Irish coasts over the weekend.",
+          "summary": "Met Éireann has issued Status Yellow wind warnings for six western coastal counties and for all Irish coasts over the weekend.",
           "published": "2026-12-19T03:32:46.000Z",
           "source": "rte",
           "kind": "news",

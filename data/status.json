@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T21:04:58.894Z",
+  "generatedAt": "2026-12-19T00:24:33.777Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-18T21:04:58.894Z",
-      "fetchedAt": "2026-12-18T21:04:58.894Z",
+      "checkedAt": "2026-12-19T00:24:33.777Z",
+      "fetchedAt": "2026-12-19T00:24:33.777Z",
       "items": [
         {
           "id": "2.49.0.1.372.0.261218104737.09171eb7-d414-4872-90ea-9d5404b98463",
@@ -24,19 +24,6 @@
           "expiry": "2026-12-20T05:00:00+00:00",
           "issued": "2026-12-18T10:47:37.721355+00:00",
           "url": "https://www.met.ie/warnings-today.html"
-        },
-        {
-          "id": "2.49.0.1.372.0.261218193611.8a35094d-202b-43bc-98de-7ba773dedb07",
-          "title": "Status Yellow - Wind warning for Waterford, Wexford",
-          "description": "Strong and gusty southerly winds, especially along coasts. Be aware of potential impacts: Debris, loose objects displaced Difficult driving and cycling conditions",
-          "level": "yellow",
-          "types": [
-            "Wind"
-          ],
-          "onset": "2026-12-18T19:40:00+00:00",
-          "expiry": "2026-12-18T23:00:00+00:00",
-          "issued": "2026-12-18T19:36:11.091184+00:00",
-          "url": "https://www.met.ie/warnings-today.html"
         }
       ]
     },
@@ -47,8 +34,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-18T21:04:58.894Z",
-      "fetchedAt": "2026-12-18T21:04:58.894Z",
+      "checkedAt": "2026-12-19T00:24:33.777Z",
+      "fetchedAt": "2026-12-19T00:24:33.777Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/2612170301_CVE-2026-151754.pdf",
@@ -559,8 +546,8 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-18T21:04:58.894Z",
-      "fetchedAt": "2026-12-18T21:04:58.894Z",
+      "checkedAt": "2026-12-19T00:24:33.777Z",
+      "fetchedAt": "2026-12-19T00:24:33.777Z",
       "items": [
         {
           "id": "https://www.thejournal.ie/ms-readathon-says-donors-personal-information-and-card-details-were-accessed-in-data-breach-7264059-Dec2026/",
@@ -611,8 +598,8 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-18T21:04:58.894Z",
-      "fetchedAt": "2026-12-18T21:04:58.894Z",
+      "checkedAt": "2026-12-19T00:24:33.777Z",
+      "fetchedAt": "2026-12-19T00:24:33.777Z",
       "items": [
         {
           "id": "https://www.rte.ie/news/2026/1217/1603268-pac-cybersecurity/",

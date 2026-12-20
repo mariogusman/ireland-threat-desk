@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T22:36:10.162Z",
+  "generatedAt": "2026-12-20T01:28:26.466Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-19T22:36:10.162Z",
-      "fetchedAt": "2026-12-19T22:36:10.162Z",
+      "checkedAt": "2026-12-20T01:28:26.466Z",
+      "fetchedAt": "2026-12-20T01:28:26.466Z",
       "items": [
         {
           "id": "2.49.0.1.372.0.261219084903.53010837-00b0-469f-abdf-0fe03e4f4ede",
@@ -47,8 +47,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-19T22:36:10.162Z",
-      "fetchedAt": "2026-12-19T22:36:10.162Z",
+      "checkedAt": "2026-12-20T01:28:26.466Z",
+      "fetchedAt": "2026-12-20T01:28:26.466Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/2612170301_CVE-2026-151754.pdf",
@@ -559,8 +559,8 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-19T22:36:10.162Z",
-      "fetchedAt": "2026-12-19T22:36:10.162Z",
+      "checkedAt": "2026-12-20T01:28:26.466Z",
+      "fetchedAt": "2026-12-20T01:28:26.466Z",
       "items": [
         {
           "id": "https://www.thejournal.ie/met-eireann-wind-warning-2-7264365-Dec2026/",
@@ -581,8 +581,8 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-19T22:36:10.162Z",
-      "fetchedAt": "2026-12-19T22:36:10.162Z",
+      "checkedAt": "2026-12-20T01:28:26.466Z",
+      "fetchedAt": "2026-12-20T01:28:26.466Z",
       "items": [
         {
           "id": "https://www.rte.ie/news/ireland/2026/1219/1603462-yellow-wind-warning/",

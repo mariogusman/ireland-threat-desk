@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T13:37:34.046Z",
+  "generatedAt": "2026-12-20T17:57:30.550Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-20T13:37:34.046Z",
-      "fetchedAt": "2026-12-20T13:37:34.046Z",
+      "checkedAt": "2026-12-20T17:57:30.550Z",
+      "fetchedAt": "2026-12-20T17:57:30.550Z",
       "items": []
     },
     "ncsc": {
@@ -20,8 +20,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-20T13:37:34.046Z",
-      "fetchedAt": "2026-12-20T13:37:34.046Z",
+      "checkedAt": "2026-12-20T17:57:30.550Z",
+      "fetchedAt": "2026-12-20T17:57:30.550Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/2612170301_CVE-2026-151754.pdf",
@@ -532,9 +532,20 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-20T13:37:34.046Z",
-      "fetchedAt": "2026-12-20T13:37:34.046Z",
-      "items": []
+      "checkedAt": "2026-12-20T17:57:30.550Z",
+      "fetchedAt": "2026-12-20T17:57:30.550Z",
+      "items": [
+        {
+          "id": "https://www.thejournal.ie/ukraine-attacks-crimean-bridge-7264931-Dec2026/",
+          "title": "Transport suspended after a second attack on Crimean bridge",
+          "url": "https://www.thejournal.ie/ukraine-attacks-crimean-bridge-7264931-Dec2026/",
+          "summary": "More than 200 drones and missiles in the latest assault on the already-damaged bridge.",
+          "published": "2026-12-20T16:43:00.000Z",
+          "source": "journal",
+          "kind": "news",
+          "topic": "Travel disruption"
+        }
+      ]
     },
     "rte": {
       "id": "rte",
@@ -543,8 +554,8 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-20T13:37:34.046Z",
-      "fetchedAt": "2026-12-20T13:37:34.046Z",
+      "checkedAt": "2026-12-20T17:57:30.550Z",
+      "fetchedAt": "2026-12-20T17:57:30.550Z",
       "items": [
         {
           "id": "https://www.rte.ie/news/ireland/2026/1219/1603462-yellow-wind-warning/",

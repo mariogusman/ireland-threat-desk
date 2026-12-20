@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T01:28:26.466Z",
+  "generatedAt": "2026-12-20T07:08:06.687Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,36 +9,9 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-20T01:28:26.466Z",
-      "fetchedAt": "2026-12-20T01:28:26.466Z",
-      "items": [
-        {
-          "id": "2.49.0.1.372.0.261219084903.53010837-00b0-469f-abdf-0fe03e4f4ede",
-          "title": "Status Yellow - Wind warning for Clare, Donegal, Galway, Kerry, Mayo, Sligo",
-          "description": "Strong northerly winds, especially strong along coastal and exposed areas. Be aware of potential impacts: &bull; Debris, loose objects displaced &bull; Difficult travelling conditions &bull; Large coastal waves",
-          "level": "yellow",
-          "types": [
-            "Wind"
-          ],
-          "onset": "2026-12-19T17:00:00+00:00",
-          "expiry": "2026-12-20T05:00:00+00:00",
-          "issued": "2026-12-19T08:49:03.146005+00:00",
-          "url": "https://www.met.ie/warnings-today.html"
-        },
-        {
-          "id": "2.49.0.1.372.0.261219085823.1edb197c-9021-43bb-a372-76304b81dff7",
-          "title": "Status Yellow - Wind warning for Cork, Waterford",
-          "description": "Strong and gusty northwesterly winds. Be aware of potential impacts: Debris, loose objects displaced Difficult driving and cycling conditions Some fallen trees, branches",
-          "level": "yellow",
-          "types": [
-            "Wind"
-          ],
-          "onset": "2026-12-19T21:00:00+00:00",
-          "expiry": "2026-12-20T09:00:00+00:00",
-          "issued": "2026-12-19T08:58:22.930423+00:00",
-          "url": "https://www.met.ie/warnings-today.html"
-        }
-      ]
+      "checkedAt": "2026-12-20T07:08:06.687Z",
+      "fetchedAt": "2026-12-20T07:08:06.687Z",
+      "items": []
     },
     "ncsc": {
       "id": "ncsc",
@@ -47,8 +20,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-20T01:28:26.466Z",
-      "fetchedAt": "2026-12-20T01:28:26.466Z",
+      "checkedAt": "2026-12-20T07:08:06.687Z",
+      "fetchedAt": "2026-12-20T07:08:06.687Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/2612170301_CVE-2026-151754.pdf",
@@ -559,8 +532,8 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-20T01:28:26.466Z",
-      "fetchedAt": "2026-12-20T01:28:26.466Z",
+      "checkedAt": "2026-12-20T07:08:06.687Z",
+      "fetchedAt": "2026-12-20T07:08:06.687Z",
       "items": [
         {
           "id": "https://www.thejournal.ie/met-eireann-wind-warning-2-7264365-Dec2026/",
@@ -581,8 +554,8 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-20T01:28:26.466Z",
-      "fetchedAt": "2026-12-20T01:28:26.466Z",
+      "checkedAt": "2026-12-20T07:08:06.687Z",
+      "fetchedAt": "2026-12-20T07:08:06.687Z",
       "items": [
         {
           "id": "https://www.rte.ie/news/ireland/2026/1219/1603462-yellow-wind-warning/",

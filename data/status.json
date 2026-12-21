@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T06:28:54.665Z",
+  "generatedAt": "2026-12-21T16:18:27.720Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-21T06:28:54.665Z",
-      "fetchedAt": "2026-12-21T06:28:54.665Z",
+      "checkedAt": "2026-12-21T16:18:27.720Z",
+      "fetchedAt": "2026-12-21T16:18:27.720Z",
       "items": []
     },
     "ncsc": {
@@ -20,8 +20,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-21T06:28:54.665Z",
-      "fetchedAt": "2026-12-21T06:28:54.665Z",
+      "checkedAt": "2026-12-21T16:18:27.720Z",
+      "fetchedAt": "2026-12-21T16:18:27.720Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/2612170301_CVE-2026-151754.pdf",
@@ -532,8 +532,8 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-21T06:28:54.665Z",
-      "fetchedAt": "2026-12-21T06:28:54.665Z",
+      "checkedAt": "2026-12-21T16:18:27.720Z",
+      "fetchedAt": "2026-12-21T16:18:27.720Z",
       "items": [
         {
           "id": "https://www.thejournal.ie/ukraine-attacks-crimean-bridge-7264931-Dec2026/",
@@ -554,8 +554,8 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-21T06:28:54.665Z",
-      "fetchedAt": "2026-12-21T06:28:54.665Z",
+      "checkedAt": "2026-12-21T16:18:27.720Z",
+      "fetchedAt": "2026-12-21T16:18:27.720Z",
       "items": [
         {
           "id": "https://www.rte.ie/news/environment/2026/1221/1603594-climate-change-weather/",

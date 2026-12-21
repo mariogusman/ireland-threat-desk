@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T00:45:23.437Z",
+  "generatedAt": "2026-12-21T06:28:54.665Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-21T00:45:23.437Z",
-      "fetchedAt": "2026-12-21T00:45:23.437Z",
+      "checkedAt": "2026-12-21T06:28:54.665Z",
+      "fetchedAt": "2026-12-21T06:28:54.665Z",
       "items": []
     },
     "ncsc": {
@@ -20,8 +20,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-21T00:45:23.437Z",
-      "fetchedAt": "2026-12-21T00:45:23.437Z",
+      "checkedAt": "2026-12-21T06:28:54.665Z",
+      "fetchedAt": "2026-12-21T06:28:54.665Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/2612170301_CVE-2026-151754.pdf",
@@ -532,8 +532,8 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-21T00:45:23.437Z",
-      "fetchedAt": "2026-12-21T00:45:23.437Z",
+      "checkedAt": "2026-12-21T06:28:54.665Z",
+      "fetchedAt": "2026-12-21T06:28:54.665Z",
       "items": [
         {
           "id": "https://www.thejournal.ie/ukraine-attacks-crimean-bridge-7264931-Dec2026/",
@@ -554,9 +554,19 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-21T00:45:23.437Z",
-      "fetchedAt": "2026-12-21T00:45:23.437Z",
+      "checkedAt": "2026-12-21T06:28:54.665Z",
+      "fetchedAt": "2026-12-21T06:28:54.665Z",
       "items": [
+        {
+          "id": "https://www.rte.ie/news/environment/2026/1221/1603594-climate-change-weather/",
+          "title": "Ireland 'not prepared' for severe weather events - report",
+          "url": "https://www.rte.ie/news/environment/2026/1221/1603594-climate-change-weather/",
+          "summary": "Climate researchers at Maynooth University have warned that Ireland is \"not prepared\" for extreme weather patterns after a year of \"exceptional climate extremes\".",
+          "published": "2026-12-21T05:26:19.000Z",
+          "source": "rte",
+          "kind": "news",
+          "topic": "Weather & flooding"
+        },
         {
           "id": "https://www.rte.ie/news/ireland/2026/1219/1603462-yellow-wind-warning/",
           "title": "Yellow wind warning in place for eight counties",
@@ -566,16 +576,6 @@
           "source": "rte",
           "kind": "news",
           "topic": "Weather & flooding"
-        },
-        {
-          "id": "https://www.rte.ie/news/2026/1217/1603268-pac-cybersecurity/",
-          "title": "Significant rise in number of cybersecurity hacks - NCSC",
-          "url": "https://www.rte.ie/news/2026/1217/1603268-pac-cybersecurity/",
-          "summary": "The Public Accounts Committee has heard that there has been a significant increase in the volume and severity of cybersecurity attacks since the start of September.",
-          "published": "2026-12-17T14:33:53.000Z",
-          "source": "rte",
-          "kind": "news",
-          "topic": "Cyber security"
         }
       ]
     }

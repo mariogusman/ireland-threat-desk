@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T03:31:28.508Z",
+  "generatedAt": "2026-12-23T10:58:18.557Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-23T03:31:28.508Z",
-      "fetchedAt": "2026-12-23T03:31:28.508Z",
+      "checkedAt": "2026-12-23T10:58:18.557Z",
+      "fetchedAt": "2026-12-23T10:58:18.557Z",
       "items": []
     },
     "ncsc": {
@@ -20,8 +20,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-23T03:31:28.508Z",
-      "fetchedAt": "2026-12-23T03:31:28.508Z",
+      "checkedAt": "2026-12-23T10:58:18.557Z",
+      "fetchedAt": "2026-12-23T10:58:18.557Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/2612170301_CVE-2026-151754.pdf",
@@ -532,9 +532,19 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-23T03:31:28.508Z",
-      "fetchedAt": "2026-12-23T03:31:28.508Z",
+      "checkedAt": "2026-12-23T10:58:18.557Z",
+      "fetchedAt": "2026-12-23T10:58:18.557Z",
       "items": [
+        {
+          "id": "https://www.thejournal.ie/us-christmas-travel-storms-7267701-Dec2026/",
+          "title": "Severe storms to disrupt Christmas travel across the US with heavy snow and flooding affecting millions",
+          "url": "https://www.thejournal.ie/us-christmas-travel-storms-7267701-Dec2026/",
+          "summary": "The unsettled conditions have already caused disruption across parts of the West Coast, leaving hundreds of thousands of homes without electricity.",
+          "published": "2026-12-23T10:34:00.000Z",
+          "source": "journal",
+          "kind": "news",
+          "topic": "Weather & flooding"
+        },
         {
           "id": "https://www.thejournal.ie/basel-switzerland-measles-outbreak-france-germany-7267445-Dec2026/",
           "title": "More than 70 people quarantined in Swiss city bordering France and Germany after measles outbreak",
@@ -554,8 +564,8 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-23T03:31:28.508Z",
-      "fetchedAt": "2026-12-23T03:31:28.508Z",
+      "checkedAt": "2026-12-23T10:58:18.557Z",
+      "fetchedAt": "2026-12-23T10:58:18.557Z",
       "items": [
         {
           "id": "https://www.rte.ie/news/environment/2026/1221/1603594-climate-change-weather/",

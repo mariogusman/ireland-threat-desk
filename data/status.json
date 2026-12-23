@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T17:52:45.002Z",
+  "generatedAt": "2026-12-23T22:50:29.354Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-23T17:52:45.002Z",
-      "fetchedAt": "2026-12-23T17:52:45.002Z",
+      "checkedAt": "2026-12-23T22:50:29.354Z",
+      "fetchedAt": "2026-12-23T22:50:29.354Z",
       "items": []
     },
     "ncsc": {
@@ -20,8 +20,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-23T17:52:45.002Z",
-      "fetchedAt": "2026-12-23T17:52:45.002Z",
+      "checkedAt": "2026-12-23T22:50:29.354Z",
+      "fetchedAt": "2026-12-23T22:50:29.354Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/Invanti_ITSM_Security_incident.pdf",
@@ -532,8 +532,8 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-23T17:52:45.002Z",
-      "fetchedAt": "2026-12-23T17:52:45.002Z",
+      "checkedAt": "2026-12-23T22:50:29.354Z",
+      "fetchedAt": "2026-12-23T22:50:29.354Z",
       "items": [
         {
           "id": "https://www.thejournal.ie/measles-case-in-cork-7267843-Dec2026/",
@@ -554,16 +554,6 @@
           "source": "journal",
           "kind": "news",
           "topic": "Weather & flooding"
-        },
-        {
-          "id": "https://www.thejournal.ie/basel-switzerland-measles-outbreak-france-germany-7267445-Dec2026/",
-          "title": "More than 70 people quarantined in Swiss city bordering France and Germany after measles outbreak",
-          "url": "https://www.thejournal.ie/basel-switzerland-measles-outbreak-france-germany-7267445-Dec2026/",
-          "summary": "Switzerland’s Basel cantons announced three measles cases on 15 December.",
-          "published": "2026-12-22T18:28:36.000Z",
-          "source": "journal",
-          "kind": "news",
-          "topic": "Public health"
         }
       ]
     },
@@ -574,20 +564,9 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-23T17:52:45.002Z",
-      "fetchedAt": "2026-12-23T17:52:45.002Z",
-      "items": [
-        {
-          "id": "https://www.rte.ie/news/environment/2026/1221/1603594-climate-change-weather/",
-          "title": "Ireland 'not prepared' for severe weather events - report",
-          "url": "https://www.rte.ie/news/environment/2026/1221/1603594-climate-change-weather/",
-          "summary": "Climate researchers at Maynooth University have warned that Ireland is \"not prepared\" for extreme weather patterns after a year of \"exceptional climate extremes\".",
-          "published": "2026-12-21T05:26:19.000Z",
-          "source": "rte",
-          "kind": "news",
-          "topic": "Weather & flooding"
-        }
-      ]
+      "checkedAt": "2026-12-23T22:50:29.354Z",
+      "fetchedAt": "2026-12-23T22:50:29.354Z",
+      "items": []
     }
   }
 }

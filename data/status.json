@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T10:58:18.557Z",
+  "generatedAt": "2026-12-23T17:52:45.002Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-23T10:58:18.557Z",
-      "fetchedAt": "2026-12-23T10:58:18.557Z",
+      "checkedAt": "2026-12-23T17:52:45.002Z",
+      "fetchedAt": "2026-12-23T17:52:45.002Z",
       "items": []
     },
     "ncsc": {
@@ -20,9 +20,19 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-23T10:58:18.557Z",
-      "fetchedAt": "2026-12-23T10:58:18.557Z",
+      "checkedAt": "2026-12-23T17:52:45.002Z",
+      "fetchedAt": "2026-12-23T17:52:45.002Z",
       "items": [
+        {
+          "id": "https://www.ncsc.gov.ie/pdfs/Invanti_ITSM_Security_incident.pdf",
+          "title": "Ivanti ITSM Cyber Security Incident",
+          "url": "https://www.ncsc.gov.ie/pdfs/Invanti_ITSM_Security_incident.pdf",
+          "summary": "",
+          "published": "2026-12-23T00:00:00.000Z",
+          "source": "ncsc",
+          "kind": "cyber",
+          "topic": "Cyber security"
+        },
         {
           "id": "https://www.ncsc.gov.ie/pdfs/2612170301_CVE-2026-151754.pdf",
           "title": "Critical Vulnerability in Barracuda ESG (CVE-2026-151754)",
@@ -512,16 +522,6 @@
           "source": "ncsc",
           "kind": "cyber",
           "topic": "Cyber security"
-        },
-        {
-          "id": "https://www.ncsc.gov.ie/pdfs/2609100235_CVE-2026-84869.pdf",
-          "title": "Critical Vulnerability in ConnectWise ScreenConnect (CVE-2026-84869)",
-          "url": "https://www.ncsc.gov.ie/pdfs/2609100235_CVE-2026-84869.pdf",
-          "summary": "",
-          "published": "2026-09-10T00:00:00.000Z",
-          "source": "ncsc",
-          "kind": "cyber",
-          "topic": "Cyber security"
         }
       ]
     },
@@ -532,9 +532,19 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-23T10:58:18.557Z",
-      "fetchedAt": "2026-12-23T10:58:18.557Z",
+      "checkedAt": "2026-12-23T17:52:45.002Z",
+      "fetchedAt": "2026-12-23T17:52:45.002Z",
       "items": [
+        {
+          "id": "https://www.thejournal.ie/measles-case-in-cork-7267843-Dec2026/",
+          "title": "HSE alert for measles after confirmed case in Clonakilty",
+          "url": "https://www.thejournal.ie/measles-case-in-cork-7267843-Dec2026/",
+          "summary": "Measles is a viral infection that is highly spreadable, that begins with cold- and flu-like symptoms.",
+          "published": "2026-12-23T11:11:49.000Z",
+          "source": "journal",
+          "kind": "news",
+          "topic": "Public health"
+        },
         {
           "id": "https://www.thejournal.ie/us-christmas-travel-storms-7267701-Dec2026/",
           "title": "Severe storms to disrupt Christmas travel across the US with heavy snow and flooding affecting millions",
@@ -564,8 +574,8 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-23T10:58:18.557Z",
-      "fetchedAt": "2026-12-23T10:58:18.557Z",
+      "checkedAt": "2026-12-23T17:52:45.002Z",
+      "fetchedAt": "2026-12-23T17:52:45.002Z",
       "items": [
         {
           "id": "https://www.rte.ie/news/environment/2026/1221/1603594-climate-change-weather/",

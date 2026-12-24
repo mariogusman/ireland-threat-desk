@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T10:46:35.909Z",
+  "generatedAt": "2026-12-24T17:28:07.461Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-24T10:46:35.909Z",
-      "fetchedAt": "2026-12-24T10:46:35.909Z",
+      "checkedAt": "2026-12-24T17:28:07.461Z",
+      "fetchedAt": "2026-12-24T17:28:07.461Z",
       "items": []
     },
     "ncsc": {
@@ -20,9 +20,29 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-24T10:46:35.909Z",
-      "fetchedAt": "2026-12-24T10:46:35.909Z",
+      "checkedAt": "2026-12-24T17:28:07.461Z",
+      "fetchedAt": "2026-12-24T17:28:07.461Z",
       "items": [
+        {
+          "id": "https://www.ncsc.gov.ie/pdfs/Invanti_ITSM_Security_incident.pdf",
+          "title": "Ivanti ITSM Cyber Security Incident",
+          "url": "https://www.ncsc.gov.ie/pdfs/Invanti_ITSM_Security_incident.pdf",
+          "summary": "",
+          "published": "2026-12-23T00:00:00.000Z",
+          "source": "ncsc",
+          "kind": "cyber",
+          "topic": "Cyber security"
+        },
+        {
+          "id": "https://www.ncsc.gov.ie/pdfs/2612240315_CVE-2026-126983.pdf",
+          "title": "Vulnerability in SMB 3.1.1 (CVE-2026-126983)",
+          "url": "https://www.ncsc.gov.ie/pdfs/2612240315_CVE-2026-126983.pdf",
+          "summary": "",
+          "published": "2026-12-24T00:00:00.000Z",
+          "source": "ncsc",
+          "kind": "cyber",
+          "topic": "Cyber security"
+        },
         {
           "id": "https://www.ncsc.gov.ie/pdfs/Invanti_ITSM_Security_incident.pdf",
           "title": "Ivanti ITSM Cyber Security Incident",
@@ -502,26 +522,6 @@
           "source": "ncsc",
           "kind": "cyber",
           "topic": "Cyber security"
-        },
-        {
-          "id": "https://www.ncsc.gov.ie/pdfs/2609100236_CVE-2026-85102_CVE-2026-85103.pdf",
-          "title": "Critical vulnerabilites in Check Point: Quantum Security Gateway & Quantum Security Management",
-          "url": "https://www.ncsc.gov.ie/pdfs/2609100236_CVE-2026-85102_CVE-2026-85103.pdf",
-          "summary": "",
-          "published": "2026-09-11T00:00:00.000Z",
-          "source": "ncsc",
-          "kind": "cyber",
-          "topic": "Cyber security"
-        },
-        {
-          "id": "https://www.ncsc.gov.ie/pdfs/2609100238_CVE-2026-67401.pdf",
-          "title": "Critical Vulnerability in WebPros: cPanel/WHM (CVE-2026-67401)",
-          "url": "https://www.ncsc.gov.ie/pdfs/2609100238_CVE-2026-67401.pdf",
-          "summary": "",
-          "published": "2026-09-10T00:00:00.000Z",
-          "source": "ncsc",
-          "kind": "cyber",
-          "topic": "Cyber security"
         }
       ]
     },
@@ -532,9 +532,19 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-24T10:46:35.909Z",
-      "fetchedAt": "2026-12-24T10:46:35.909Z",
+      "checkedAt": "2026-12-24T17:28:07.461Z",
+      "fetchedAt": "2026-12-24T17:28:07.461Z",
       "items": [
+        {
+          "id": "https://www.thejournal.ie/macron-iran-hostile-actions-france-7268889-Dec2026/",
+          "title": "Macron says he asked Iranian president to stop 'hostile actions' against France",
+          "url": "https://www.thejournal.ie/macron-iran-hostile-actions-france-7268889-Dec2026/",
+          "summary": "It comes after Paris accused Tehran of carrying out large-scale cyberattacks against smart refrigerators in October.",
+          "published": "2026-12-24T17:10:08.000Z",
+          "source": "journal",
+          "kind": "news",
+          "topic": "Cyber security"
+        },
         {
           "id": "https://www.thejournal.ie/christmas-eve-weather-forecast-7268690-Dec2026/",
           "title": "Rain and drizzle forecast across Christmas Eve",
@@ -544,16 +554,6 @@
           "source": "journal",
           "kind": "news",
           "topic": "Weather & flooding"
-        },
-        {
-          "id": "https://www.thejournal.ie/measles-case-in-cork-7267843-Dec2026/",
-          "title": "HSE alert for measles after confirmed case in Clonakilty",
-          "url": "https://www.thejournal.ie/measles-case-in-cork-7267843-Dec2026/",
-          "summary": "Measles is a viral infection that is highly spreadable, that begins with cold- and flu-like symptoms.",
-          "published": "2026-12-23T11:11:49.000Z",
-          "source": "journal",
-          "kind": "news",
-          "topic": "Public health"
         }
       ]
     },
@@ -564,8 +564,8 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-24T10:46:35.909Z",
-      "fetchedAt": "2026-12-24T10:46:35.909Z",
+      "checkedAt": "2026-12-24T17:28:07.461Z",
+      "fetchedAt": "2026-12-24T17:28:07.461Z",
       "items": [
         {
           "id": "https://www.rte.ie/news/2026/1222/1603804-podcast-business-year-in-review/",

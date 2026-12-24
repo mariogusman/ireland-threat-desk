@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T03:10:57.152Z",
+  "generatedAt": "2026-12-24T10:46:35.909Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-24T03:10:57.152Z",
-      "fetchedAt": "2026-12-24T03:10:57.152Z",
+      "checkedAt": "2026-12-24T10:46:35.909Z",
+      "fetchedAt": "2026-12-24T10:46:35.909Z",
       "items": []
     },
     "ncsc": {
@@ -20,8 +20,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-24T03:10:57.152Z",
-      "fetchedAt": "2026-12-24T03:10:57.152Z",
+      "checkedAt": "2026-12-24T10:46:35.909Z",
+      "fetchedAt": "2026-12-24T10:46:35.909Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/Invanti_ITSM_Security_incident.pdf",
@@ -532,9 +532,19 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-24T03:10:57.152Z",
-      "fetchedAt": "2026-12-24T03:10:57.152Z",
+      "checkedAt": "2026-12-24T10:46:35.909Z",
+      "fetchedAt": "2026-12-24T10:46:35.909Z",
       "items": [
+        {
+          "id": "https://www.thejournal.ie/christmas-eve-weather-forecast-7268690-Dec2026/",
+          "title": "Rain and drizzle forecast across Christmas Eve",
+          "url": "https://www.thejournal.ie/christmas-eve-weather-forecast-7268690-Dec2026/",
+          "summary": "Highest temperatures today are forecast to be between 11C and 14C.",
+          "published": "2026-12-24T07:49:43.000Z",
+          "source": "journal",
+          "kind": "news",
+          "topic": "Weather & flooding"
+        },
         {
           "id": "https://www.thejournal.ie/measles-case-in-cork-7267843-Dec2026/",
           "title": "HSE alert for measles after confirmed case in Clonakilty",
@@ -544,16 +554,6 @@
           "source": "journal",
           "kind": "news",
           "topic": "Public health"
-        },
-        {
-          "id": "https://www.thejournal.ie/us-christmas-travel-storms-7267701-Dec2026/",
-          "title": "Severe storms to disrupt Christmas travel across the US with heavy snow and flooding affecting millions",
-          "url": "https://www.thejournal.ie/us-christmas-travel-storms-7267701-Dec2026/",
-          "summary": "The unsettled conditions have already caused disruption across parts of the West Coast, leaving hundreds of thousands of homes without electricity.",
-          "published": "2026-12-23T10:34:00.000Z",
-          "source": "journal",
-          "kind": "news",
-          "topic": "Weather & flooding"
         }
       ]
     },
@@ -564,9 +564,20 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-24T03:10:57.152Z",
-      "fetchedAt": "2026-12-24T03:10:57.152Z",
-      "items": []
+      "checkedAt": "2026-12-24T10:46:35.909Z",
+      "fetchedAt": "2026-12-24T10:46:35.909Z",
+      "items": [
+        {
+          "id": "https://www.rte.ie/news/2026/1222/1603804-podcast-business-year-in-review/",
+          "title": "2026 in review: Year of strikes, protests and AI",
+          "url": "https://www.rte.ie/news/2026/1222/1603804-podcast-business-year-in-review/",
+          "summary": "Cyberattacks, geo-political storms, fuel protests, inflation, a public sector pay deal and a potential airline strike made 2026 an eventful year in business.",
+          "published": "2026-12-22T14:13:56.000Z",
+          "source": "rte",
+          "kind": "news",
+          "topic": "Cyber security"
+        }
+      ]
     }
   }
 }

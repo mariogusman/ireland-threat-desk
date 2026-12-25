@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T09:33:37.654Z",
+  "generatedAt": "2026-12-25T16:53:14.032Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-25T09:33:37.654Z",
-      "fetchedAt": "2026-12-25T09:33:37.654Z",
+      "checkedAt": "2026-12-25T16:53:14.032Z",
+      "fetchedAt": "2026-12-25T16:53:14.032Z",
       "items": []
     },
     "ncsc": {
@@ -20,8 +20,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-25T09:33:37.654Z",
-      "fetchedAt": "2026-12-25T09:33:37.654Z",
+      "checkedAt": "2026-12-25T16:53:14.032Z",
+      "fetchedAt": "2026-12-25T16:53:14.032Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/Invanti_ITSM_Security_incident.pdf",
@@ -532,9 +532,19 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-25T09:33:37.654Z",
-      "fetchedAt": "2026-12-25T09:33:37.654Z",
+      "checkedAt": "2026-12-25T16:53:14.032Z",
+      "fetchedAt": "2026-12-25T16:53:14.032Z",
       "items": [
+        {
+          "id": "https://www.thejournal.ie/us-winter-storm-travel-7269005-Dec2026/",
+          "title": "Thousands of flights delayed or cancelled in US due to stormy weather",
+          "url": "https://www.thejournal.ie/us-winter-storm-travel-7269005-Dec2026/",
+          "summary": "By 4.30am (9.30am GMT) Friday, there were already more than 350 delays and 596 cancellations.",
+          "published": "2026-12-25T14:45:00.000Z",
+          "source": "journal",
+          "kind": "news",
+          "topic": "Travel disruption"
+        },
         {
           "id": "https://www.thejournal.ie/macron-iran-hostile-actions-france-7268889-Dec2026/",
           "title": "Macron says he asked Iranian president to stop 'hostile actions' against France",
@@ -544,16 +554,6 @@
           "source": "journal",
           "kind": "news",
           "topic": "Cyber security"
-        },
-        {
-          "id": "https://www.thejournal.ie/christmas-eve-weather-forecast-7268690-Dec2026/",
-          "title": "Rain and drizzle forecast across Christmas Eve",
-          "url": "https://www.thejournal.ie/christmas-eve-weather-forecast-7268690-Dec2026/",
-          "summary": "Highest temperatures today are forecast to be between 11C and 14C.",
-          "published": "2026-12-24T07:49:43.000Z",
-          "source": "journal",
-          "kind": "news",
-          "topic": "Weather & flooding"
         }
       ]
     },
@@ -564,8 +564,8 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-25T09:33:37.654Z",
-      "fetchedAt": "2026-12-25T09:33:37.654Z",
+      "checkedAt": "2026-12-25T16:53:14.032Z",
+      "fetchedAt": "2026-12-25T16:53:14.032Z",
       "items": [
         {
           "id": "https://www.rte.ie/news/2026/1222/1603804-podcast-business-year-in-review/",

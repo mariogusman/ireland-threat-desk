@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T02:15:07.676Z",
+  "generatedAt": "2026-12-26T08:53:11.637Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-26T02:15:07.676Z",
-      "fetchedAt": "2026-12-26T02:15:07.676Z",
+      "checkedAt": "2026-12-26T08:53:11.637Z",
+      "fetchedAt": "2026-12-26T08:53:11.637Z",
       "items": []
     },
     "ncsc": {
@@ -20,8 +20,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-26T02:15:07.676Z",
-      "fetchedAt": "2026-12-26T02:15:07.676Z",
+      "checkedAt": "2026-12-26T08:53:11.637Z",
+      "fetchedAt": "2026-12-26T08:53:11.637Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/Invanti_ITSM_Security_incident.pdf",
@@ -532,8 +532,8 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-26T02:15:07.676Z",
-      "fetchedAt": "2026-12-26T02:15:07.676Z",
+      "checkedAt": "2026-12-26T08:53:11.637Z",
+      "fetchedAt": "2026-12-26T08:53:11.637Z",
       "items": [
         {
           "id": "https://www.thejournal.ie/us-winter-storm-travel-7269005-Dec2026/",
@@ -564,8 +564,8 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-26T02:15:07.676Z",
-      "fetchedAt": "2026-12-26T02:15:07.676Z",
+      "checkedAt": "2026-12-26T08:53:11.637Z",
+      "fetchedAt": "2026-12-26T08:53:11.637Z",
       "items": [
         {
           "id": "https://www.rte.ie/news/2026/1222/1603804-podcast-business-year-in-review/",

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T23:06:44.784Z",
+  "generatedAt": "2026-12-27T02:32:28.757Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-26T23:06:44.784Z",
-      "fetchedAt": "2026-12-26T23:06:44.784Z",
+      "checkedAt": "2026-12-27T02:32:28.757Z",
+      "fetchedAt": "2026-12-27T02:32:28.757Z",
       "items": []
     },
     "ncsc": {
@@ -20,8 +20,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-26T23:06:44.784Z",
-      "fetchedAt": "2026-12-26T23:06:44.784Z",
+      "checkedAt": "2026-12-27T02:32:28.757Z",
+      "fetchedAt": "2026-12-27T02:32:28.757Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/Invanti_ITSM_Security_incident.pdf",
@@ -532,20 +532,9 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-26T23:06:44.784Z",
-      "fetchedAt": "2026-12-26T23:06:44.784Z",
-      "items": [
-        {
-          "id": "https://www.thejournal.ie/us-winter-storm-travel-7269005-Dec2026/",
-          "title": "Thousands of flights delayed or cancelled in US due to stormy weather",
-          "url": "https://www.thejournal.ie/us-winter-storm-travel-7269005-Dec2026/",
-          "summary": "By 4.30am (9.30am GMT) Friday, there were already more than 350 delays and 596 cancellations.",
-          "published": "2026-12-25T14:45:00.000Z",
-          "source": "journal",
-          "kind": "news",
-          "topic": "Travel disruption"
-        }
-      ]
+      "checkedAt": "2026-12-27T02:32:28.757Z",
+      "fetchedAt": "2026-12-27T02:32:28.757Z",
+      "items": []
     },
     "rte": {
       "id": "rte",
@@ -554,8 +543,8 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-26T23:06:44.784Z",
-      "fetchedAt": "2026-12-26T23:06:44.784Z",
+      "checkedAt": "2026-12-27T02:32:28.757Z",
+      "fetchedAt": "2026-12-27T02:32:28.757Z",
       "items": [
         {
           "id": "https://www.rte.ie/news/2026/1222/1603804-podcast-business-year-in-review/",

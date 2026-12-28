@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T07:59:00.201Z",
+  "generatedAt": "2026-12-28T18:55:14.320Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-28T07:59:00.201Z",
-      "fetchedAt": "2026-12-28T07:59:00.201Z",
+      "checkedAt": "2026-12-28T18:55:14.320Z",
+      "fetchedAt": "2026-12-28T18:55:14.320Z",
       "items": []
     },
     "ncsc": {
@@ -20,8 +20,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-28T07:59:00.201Z",
-      "fetchedAt": "2026-12-28T07:59:00.201Z",
+      "checkedAt": "2026-12-28T18:55:14.320Z",
+      "fetchedAt": "2026-12-28T18:55:14.320Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/Invanti_ITSM_Security_incident.pdf",
@@ -532,9 +532,29 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-28T07:59:00.201Z",
-      "fetchedAt": "2026-12-28T07:59:00.201Z",
+      "checkedAt": "2026-12-28T18:55:14.320Z",
+      "fetchedAt": "2026-12-28T18:55:14.320Z",
       "items": [
+        {
+          "id": "https://www.thejournal.ie/cyber-attack-accountancy-school-7270551-Dec2026/",
+          "title": "Financial services school in Dublin latest victim of cyberattack",
+          "url": "https://www.thejournal.ie/cyber-attack-accountancy-school-7270551-Dec2026/",
+          "summary": "The LIA, formerly known as Life Assurance Ireland, has reported the breach to the Data Protection Commission.",
+          "published": "2026-12-28T18:42:34.000Z",
+          "source": "journal",
+          "kind": "news",
+          "topic": "Cyber security"
+        },
+        {
+          "id": "https://www.thejournal.ie/myhome-data-breach-cyberattack-7270198-Dec2026/",
+          "title": "Property site MyHome.ie taken offline after users' personal data accessed in cyberattack",
+          "url": "https://www.thejournal.ie/myhome-data-breach-cyberattack-7270198-Dec2026/",
+          "summary": "Users’ names and email addresses were accessed without authorisation and subsequently targeted by fraudulent messages.",
+          "published": "2026-12-28T08:35:21.000Z",
+          "source": "journal",
+          "kind": "news",
+          "topic": "Cyber security"
+        },
         {
           "id": "https://www.thejournal.ie/vodafone-cyber-attack-ireland-7269778-Dec2026/",
           "title": "Vodafone customers in Ireland not impacted by cyberattack on its UK business",
@@ -554,9 +574,19 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-28T07:59:00.201Z",
-      "fetchedAt": "2026-12-28T07:59:00.201Z",
+      "checkedAt": "2026-12-28T18:55:14.320Z",
+      "fetchedAt": "2026-12-28T18:55:14.320Z",
       "items": [
+        {
+          "id": "https://www.rte.ie/news/business/2026/1228/1604154-myhome-website/",
+          "title": "MyHome website taken down over cyber incident",
+          "url": "https://www.rte.ie/news/business/2026/1228/1604154-myhome-website/",
+          "summary": "Online property platform MyHome.ie has taken down its website following a cyber incident.",
+          "published": "2026-12-28T08:11:32.000Z",
+          "source": "rte",
+          "kind": "news",
+          "topic": "Cyber security"
+        },
         {
           "id": "https://www.rte.ie/news/2026/1222/1603804-podcast-business-year-in-review/",
           "title": "2026 in review: Year of strikes, protests and AI",

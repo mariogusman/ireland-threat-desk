@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T09:50:00.187Z",
+  "generatedAt": "2026-12-29T17:54:46.965Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-29T09:50:00.187Z",
-      "fetchedAt": "2026-12-29T09:50:00.187Z",
+      "checkedAt": "2026-12-29T17:54:46.965Z",
+      "fetchedAt": "2026-12-29T17:54:46.965Z",
       "items": []
     },
     "ncsc": {
@@ -20,8 +20,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-29T09:50:00.187Z",
-      "fetchedAt": "2026-12-29T09:50:00.187Z",
+      "checkedAt": "2026-12-29T17:54:46.965Z",
+      "fetchedAt": "2026-12-29T17:54:46.965Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/Invanti_ITSM_Security_incident.pdf",
@@ -532,25 +532,35 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-29T09:50:00.187Z",
-      "fetchedAt": "2026-12-29T09:50:00.187Z",
+      "checkedAt": "2026-12-29T17:54:46.965Z",
+      "fetchedAt": "2026-12-29T17:54:46.965Z",
       "items": [
+        {
+          "id": "https://www.thejournal.ie/missing-woman-newport-river-mayo-7270797-Dec2026/",
+          "title": "Search for young woman stood down after body recovered from water in Co Mayo",
+          "url": "https://www.thejournal.ie/missing-woman-newport-river-mayo-7270797-Dec2026/",
+          "summary": "The woman’s body has been removed from the scene to the mortuary at Mayo University Hospital.",
+          "published": "2026-12-29T16:30:00.000Z",
+          "source": "journal",
+          "kind": "news",
+          "topic": "Service disruption"
+        },
+        {
+          "id": "https://www.thejournal.ie/dunnes-stores-card-details-data-breach-7270994-Dec2026/",
+          "title": "Dunnes Stores warns customers their card details may have been stolen in website data breach",
+          "url": "https://www.thejournal.ie/dunnes-stores-card-details-data-breach-7270994-Dec2026/",
+          "summary": "Affected customers had been advised by Dunnes Stores to contact their banks immediately.",
+          "published": "2026-12-29T15:17:59.000Z",
+          "source": "journal",
+          "kind": "news",
+          "topic": "Cyber security"
+        },
         {
           "id": "https://www.thejournal.ie/cyber-attack-accountancy-school-7270551-Dec2026/",
           "title": "Financial services school in Dublin latest victim of cyberattack",
           "url": "https://www.thejournal.ie/cyber-attack-accountancy-school-7270551-Dec2026/",
           "summary": "The LIA, formerly known as Life Assurance Ireland, has reported the breach to the Data Protection Commission.",
           "published": "2026-12-28T18:42:34.000Z",
-          "source": "journal",
-          "kind": "news",
-          "topic": "Cyber security"
-        },
-        {
-          "id": "https://www.thejournal.ie/myhome-data-breach-cyberattack-7270198-Dec2026/",
-          "title": "Property site MyHome.ie taken offline after users' personal data accessed in cyberattack",
-          "url": "https://www.thejournal.ie/myhome-data-breach-cyberattack-7270198-Dec2026/",
-          "summary": "Users’ names and email addresses were accessed without authorisation and subsequently targeted by fraudulent messages.",
-          "published": "2026-12-28T08:35:21.000Z",
           "source": "journal",
           "kind": "news",
           "topic": "Cyber security"
@@ -564,9 +574,29 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-29T09:50:00.187Z",
-      "fetchedAt": "2026-12-29T09:50:00.187Z",
+      "checkedAt": "2026-12-29T17:54:46.965Z",
+      "fetchedAt": "2026-12-29T17:54:46.965Z",
       "items": [
+        {
+          "id": "https://www.rte.ie/news/ireland/2026/1229/1604193-mayo-search/",
+          "title": "Woman's body recovered from water in Co Mayo after search",
+          "url": "https://www.rte.ie/news/ireland/2026/1229/1604193-mayo-search/",
+          "summary": "A large search operation in west Mayo has been stood down after the recovery of a woman's body from the water.",
+          "published": "2026-12-29T00:01:02.000Z",
+          "source": "rte",
+          "kind": "news",
+          "topic": "Service disruption"
+        },
+        {
+          "id": "https://www.rte.ie/news/2026/1229/1604258-dunnes-stores-data-breach/",
+          "title": "Dunnes Stores data breach may have exposed card details",
+          "url": "https://www.rte.ie/news/2026/1229/1604258-dunnes-stores-data-breach/",
+          "summary": "The Data Protection Commission has confirmed it is assessing a breach notification submitted by Dunnes Stores following reports of unauthorised activity on its website last week.",
+          "published": "2026-12-29T14:51:54.000Z",
+          "source": "rte",
+          "kind": "news",
+          "topic": "Cyber security"
+        },
         {
           "id": "https://www.rte.ie/news/business/2026/1228/1604154-myhome-website/",
           "title": "MyHome website taken down over cyber incident",

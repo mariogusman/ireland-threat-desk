@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T02:19:53.057Z",
+  "generatedAt": "2026-12-29T09:50:00.187Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-29T02:19:53.057Z",
-      "fetchedAt": "2026-12-29T02:19:53.057Z",
+      "checkedAt": "2026-12-29T09:50:00.187Z",
+      "fetchedAt": "2026-12-29T09:50:00.187Z",
       "items": []
     },
     "ncsc": {
@@ -20,8 +20,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-29T02:19:53.057Z",
-      "fetchedAt": "2026-12-29T02:19:53.057Z",
+      "checkedAt": "2026-12-29T09:50:00.187Z",
+      "fetchedAt": "2026-12-29T09:50:00.187Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/Invanti_ITSM_Security_incident.pdf",
@@ -532,8 +532,8 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-29T02:19:53.057Z",
-      "fetchedAt": "2026-12-29T02:19:53.057Z",
+      "checkedAt": "2026-12-29T09:50:00.187Z",
+      "fetchedAt": "2026-12-29T09:50:00.187Z",
       "items": [
         {
           "id": "https://www.thejournal.ie/cyber-attack-accountancy-school-7270551-Dec2026/",
@@ -564,8 +564,8 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-29T02:19:53.057Z",
-      "fetchedAt": "2026-12-29T02:19:53.057Z",
+      "checkedAt": "2026-12-29T09:50:00.187Z",
+      "fetchedAt": "2026-12-29T09:50:00.187Z",
       "items": [
         {
           "id": "https://www.rte.ie/news/business/2026/1228/1604154-myhome-website/",

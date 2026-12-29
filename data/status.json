@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T17:54:46.965Z",
+  "generatedAt": "2026-12-29T23:28:04.522Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-29T17:54:46.965Z",
-      "fetchedAt": "2026-12-29T17:54:46.965Z",
+      "checkedAt": "2026-12-29T23:28:04.522Z",
+      "fetchedAt": "2026-12-29T23:28:04.522Z",
       "items": []
     },
     "ncsc": {
@@ -20,8 +20,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-29T17:54:46.965Z",
-      "fetchedAt": "2026-12-29T17:54:46.965Z",
+      "checkedAt": "2026-12-29T23:28:04.522Z",
+      "fetchedAt": "2026-12-29T23:28:04.522Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/Invanti_ITSM_Security_incident.pdf",
@@ -532,15 +532,25 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-29T17:54:46.965Z",
-      "fetchedAt": "2026-12-29T17:54:46.965Z",
+      "checkedAt": "2026-12-29T23:28:04.522Z",
+      "fetchedAt": "2026-12-29T23:28:04.522Z",
       "items": [
+        {
+          "id": "https://www.thejournal.ie/data-breach-what-to-do-7270882-Dec2026/",
+          "title": "Your name and email have been leaked in a cyberattack. Now what?",
+          "url": "https://www.thejournal.ie/data-breach-what-to-do-7270882-Dec2026/",
+          "summary": "You can’t undo a leak, but you can prepare yourself for what might come next.",
+          "published": "2026-12-29T18:49:20.000Z",
+          "source": "journal",
+          "kind": "news",
+          "topic": "Cyber security"
+        },
         {
           "id": "https://www.thejournal.ie/missing-woman-newport-river-mayo-7270797-Dec2026/",
           "title": "Search for young woman stood down after body recovered from water in Co Mayo",
           "url": "https://www.thejournal.ie/missing-woman-newport-river-mayo-7270797-Dec2026/",
           "summary": "The woman’s body has been removed from the scene to the mortuary at Mayo University Hospital.",
-          "published": "2026-12-29T16:30:00.000Z",
+          "published": "2026-12-29T18:30:00.000Z",
           "source": "journal",
           "kind": "news",
           "topic": "Service disruption"
@@ -554,16 +564,6 @@
           "source": "journal",
           "kind": "news",
           "topic": "Cyber security"
-        },
-        {
-          "id": "https://www.thejournal.ie/cyber-attack-accountancy-school-7270551-Dec2026/",
-          "title": "Financial services school in Dublin latest victim of cyberattack",
-          "url": "https://www.thejournal.ie/cyber-attack-accountancy-school-7270551-Dec2026/",
-          "summary": "The LIA, formerly known as Life Assurance Ireland, has reported the breach to the Data Protection Commission.",
-          "published": "2026-12-28T18:42:34.000Z",
-          "source": "journal",
-          "kind": "news",
-          "topic": "Cyber security"
         }
       ]
     },
@@ -574,8 +574,8 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-29T17:54:46.965Z",
-      "fetchedAt": "2026-12-29T17:54:46.965Z",
+      "checkedAt": "2026-12-29T23:28:04.522Z",
+      "fetchedAt": "2026-12-29T23:28:04.522Z",
       "items": [
         {
           "id": "https://www.rte.ie/news/ireland/2026/1229/1604193-mayo-search/",

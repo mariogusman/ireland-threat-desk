@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T23:28:04.522Z",
+  "generatedAt": "2026-12-30T03:46:19.302Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-29T23:28:04.522Z",
-      "fetchedAt": "2026-12-29T23:28:04.522Z",
+      "checkedAt": "2026-12-30T03:46:19.302Z",
+      "fetchedAt": "2026-12-30T03:46:19.302Z",
       "items": []
     },
     "ncsc": {
@@ -20,8 +20,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-29T23:28:04.522Z",
-      "fetchedAt": "2026-12-29T23:28:04.522Z",
+      "checkedAt": "2026-12-30T03:46:19.302Z",
+      "fetchedAt": "2026-12-30T03:46:19.302Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/Invanti_ITSM_Security_incident.pdf",
@@ -532,8 +532,8 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-29T23:28:04.522Z",
-      "fetchedAt": "2026-12-29T23:28:04.522Z",
+      "checkedAt": "2026-12-30T03:46:19.302Z",
+      "fetchedAt": "2026-12-30T03:46:19.302Z",
       "items": [
         {
           "id": "https://www.thejournal.ie/data-breach-what-to-do-7270882-Dec2026/",
@@ -574,8 +574,8 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-29T23:28:04.522Z",
-      "fetchedAt": "2026-12-29T23:28:04.522Z",
+      "checkedAt": "2026-12-30T03:46:19.302Z",
+      "fetchedAt": "2026-12-30T03:46:19.302Z",
       "items": [
         {
           "id": "https://www.rte.ie/news/ireland/2026/1229/1604193-mayo-search/",

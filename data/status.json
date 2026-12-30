@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T11:21:46.029Z",
+  "generatedAt": "2026-12-30T18:37:57.925Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-30T11:21:46.029Z",
-      "fetchedAt": "2026-12-30T11:21:46.029Z",
+      "checkedAt": "2026-12-30T18:37:57.925Z",
+      "fetchedAt": "2026-12-30T18:37:57.925Z",
       "items": []
     },
     "ncsc": {
@@ -20,8 +20,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-30T11:21:46.029Z",
-      "fetchedAt": "2026-12-30T11:21:46.029Z",
+      "checkedAt": "2026-12-30T18:37:57.925Z",
+      "fetchedAt": "2026-12-30T18:37:57.925Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/Invanti_ITSM_Security_incident.pdf",
@@ -532,9 +532,19 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-30T11:21:46.029Z",
-      "fetchedAt": "2026-12-30T11:21:46.029Z",
+      "checkedAt": "2026-12-30T18:37:57.925Z",
+      "fetchedAt": "2026-12-30T18:37:57.925Z",
       "items": [
+        {
+          "id": "https://www.thejournal.ie/french-pm-blames-ai-for-unprecedented-wave-of-cyberattacks-7271648-Dec2026/",
+          "title": "French PM blames AI for 'unprecedented wave' of cyberattacks after parliament site hit",
+          "url": "https://www.thejournal.ie/french-pm-blames-ai-for-unprecedented-wave-of-cyberattacks-7271648-Dec2026/",
+          "summary": "The National Assembly’s website was targeted overnight, leading it to display a black page with the message ‘Defaced by 0xRuby’ and a drawing of a pink-haired character.",
+          "published": "2026-12-30T17:20:01.000Z",
+          "source": "journal",
+          "kind": "news",
+          "topic": "Cyber security"
+        },
         {
           "id": "https://www.thejournal.ie/google-ai-code-hack-7271313-Dec2026/",
           "title": "Google says hackers stole code behind two advanced AI models in Christmas cyberattack",
@@ -564,16 +574,6 @@
           "source": "journal",
           "kind": "news",
           "topic": "Service disruption"
-        },
-        {
-          "id": "https://www.thejournal.ie/dunnes-stores-card-details-data-breach-7270994-Dec2026/",
-          "title": "Dunnes Stores warns customers their card details may have been stolen in website data breach",
-          "url": "https://www.thejournal.ie/dunnes-stores-card-details-data-breach-7270994-Dec2026/",
-          "summary": "Affected customers had been advised by Dunnes Stores to contact their banks immediately.",
-          "published": "2026-12-29T15:17:59.000Z",
-          "source": "journal",
-          "kind": "news",
-          "topic": "Cyber security"
         }
       ]
     },
@@ -584,8 +584,8 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-30T11:21:46.029Z",
-      "fetchedAt": "2026-12-30T11:21:46.029Z",
+      "checkedAt": "2026-12-30T18:37:57.925Z",
+      "fetchedAt": "2026-12-30T18:37:57.925Z",
       "items": [
         {
           "id": "https://www.rte.ie/news/ireland/2026/1229/1604193-mayo-search/",

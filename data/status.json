@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T06:59:53.757Z",
+  "generatedAt": "2026-12-31T15:14:01.505Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,9 +9,24 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-31T06:59:53.757Z",
-      "fetchedAt": "2026-12-31T06:59:53.757Z",
-      "items": []
+      "checkedAt": "2026-12-31T15:14:01.505Z",
+      "fetchedAt": "2026-12-31T15:14:01.505Z",
+      "items": [
+        {
+          "id": "2.49.0.1.372.0.261231105004.90e1ceb1-21c8-4856-9588-282ce6b5d029",
+          "title": "Status Yellow - Snow and Ice warning for Limerick, Tipperary, and northern parts of Cork and Waterford",
+          "description": "Rain turning wintry in places. Be aware of potential impacts: Hazardous travelling conditions Poor visibility Travel disruption",
+          "level": "yellow",
+          "types": [
+            "Snow",
+            "Ice"
+          ],
+          "onset": "2027-01-01T03:00:00+00:00",
+          "expiry": "2027-01-01T08:00:00+00:00",
+          "issued": "2026-12-31T10:50:04.602183+00:00",
+          "url": "https://www.met.ie/warnings-today.html"
+        }
+      ]
     },
     "ncsc": {
       "id": "ncsc",
@@ -20,8 +35,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-31T06:59:53.757Z",
-      "fetchedAt": "2026-12-31T06:59:53.757Z",
+      "checkedAt": "2026-12-31T15:14:01.505Z",
+      "fetchedAt": "2026-12-31T15:14:01.505Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/Invanti_ITSM_Security_incident.pdf",
@@ -532,9 +547,19 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-31T06:59:53.757Z",
-      "fetchedAt": "2026-12-31T06:59:53.757Z",
+      "checkedAt": "2026-12-31T15:14:01.505Z",
+      "fetchedAt": "2026-12-31T15:14:01.505Z",
       "items": [
+        {
+          "id": "https://www.thejournal.ie/met-eireann-snow-warning-7271956-Dec2026/",
+          "title": "New Year's Day snow and ice warning issued for parts of Munster",
+          "url": "https://www.thejournal.ie/met-eireann-snow-warning-7271956-Dec2026/",
+          "summary": "The warning has been issued for Limerick, Tipperary and northern parts of Cork and Waterford.",
+          "published": "2026-12-31T11:35:37.000Z",
+          "source": "journal",
+          "kind": "news",
+          "topic": "Weather & flooding"
+        },
         {
           "id": "https://www.thejournal.ie/rio-de-janeiro-grapples-with-power-cuts-ahead-of-raucous-new-years-eve-celebrations-7271728-Dec2026/",
           "title": "Rio de Janeiro grapples with power cuts ahead of raucous New Year's Eve celebrations",
@@ -564,16 +589,6 @@
           "source": "journal",
           "kind": "news",
           "topic": "Cyber security"
-        },
-        {
-          "id": "https://www.thejournal.ie/google-ai-code-hack-7271313-Dec2026/",
-          "title": "Google says hackers stole code behind two advanced AI models in Christmas cyberattack",
-          "url": "https://www.thejournal.ie/google-ai-code-hack-7271313-Dec2026/",
-          "summary": "Google is working with FBI investigators to identify who was behind the incident.",
-          "published": "2026-12-30T09:39:08.000Z",
-          "source": "journal",
-          "kind": "news",
-          "topic": "Cyber security"
         }
       ]
     },
@@ -584,9 +599,19 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-31T06:59:53.757Z",
-      "fetchedAt": "2026-12-31T06:59:53.757Z",
+      "checkedAt": "2026-12-31T15:14:01.505Z",
+      "fetchedAt": "2026-12-31T15:14:01.505Z",
       "items": [
+        {
+          "id": "https://www.rte.ie/news/2026/1231/1604404-status-yellow-snow-ice/",
+          "title": "Four counties issued Status Yellow snow and ice warning",
+          "url": "https://www.rte.ie/news/2026/1231/1604404-status-yellow-snow-ice/",
+          "summary": "A Status Yellow snow and ice warning has been issued for four counties for New Year's Day.",
+          "published": "2026-12-31T11:36:27.000Z",
+          "source": "rte",
+          "kind": "news",
+          "topic": "Weather & flooding"
+        },
         {
           "id": "https://www.rte.ie/news/ireland/2026/1229/1604193-mayo-search/",
           "title": "Woman's body recovered from water in Co Mayo after search",

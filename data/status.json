@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T15:14:01.505Z",
+  "generatedAt": "2026-12-31T21:28:29.617Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-31T15:14:01.505Z",
-      "fetchedAt": "2026-12-31T15:14:01.505Z",
+      "checkedAt": "2026-12-31T21:28:29.617Z",
+      "fetchedAt": "2026-12-31T21:28:29.617Z",
       "items": [
         {
           "id": "2.49.0.1.372.0.261231105004.90e1ceb1-21c8-4856-9588-282ce6b5d029",
@@ -35,8 +35,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-31T15:14:01.505Z",
-      "fetchedAt": "2026-12-31T15:14:01.505Z",
+      "checkedAt": "2026-12-31T21:28:29.617Z",
+      "fetchedAt": "2026-12-31T21:28:29.617Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/Invanti_ITSM_Security_incident.pdf",
@@ -547,8 +547,8 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-31T15:14:01.505Z",
-      "fetchedAt": "2026-12-31T15:14:01.505Z",
+      "checkedAt": "2026-12-31T21:28:29.617Z",
+      "fetchedAt": "2026-12-31T21:28:29.617Z",
       "items": [
         {
           "id": "https://www.thejournal.ie/met-eireann-snow-warning-7271956-Dec2026/",
@@ -579,16 +579,6 @@
           "source": "journal",
           "kind": "news",
           "topic": "Weather & flooding"
-        },
-        {
-          "id": "https://www.thejournal.ie/french-pm-blames-ai-for-unprecedented-wave-of-cyberattacks-7271648-Dec2026/",
-          "title": "French PM blames AI for 'unprecedented wave' of cyberattacks after parliament site hit",
-          "url": "https://www.thejournal.ie/french-pm-blames-ai-for-unprecedented-wave-of-cyberattacks-7271648-Dec2026/",
-          "summary": "The National Assembly’s website was targeted overnight, leading it to display a black page with the message ‘Defaced by 0xRuby’ and a drawing of a pink-haired character.",
-          "published": "2026-12-30T17:20:01.000Z",
-          "source": "journal",
-          "kind": "news",
-          "topic": "Cyber security"
         }
       ]
     },
@@ -599,14 +589,14 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-31T15:14:01.505Z",
-      "fetchedAt": "2026-12-31T15:14:01.505Z",
+      "checkedAt": "2026-12-31T21:28:29.617Z",
+      "fetchedAt": "2026-12-31T21:28:29.617Z",
       "items": [
         {
           "id": "https://www.rte.ie/news/2026/1231/1604404-status-yellow-snow-ice/",
-          "title": "Four counties issued Status Yellow snow and ice warning",
+          "title": "Snow and ice warnings issued for parts of the country",
           "url": "https://www.rte.ie/news/2026/1231/1604404-status-yellow-snow-ice/",
-          "summary": "A Status Yellow snow and ice warning has been issued for four counties for New Year's Day.",
+          "summary": "A Status Yellow snow and ice warning has been issued for four counties in the south of the country while a Status Yellow ice warning has been issued for the six counties in Northern Ireland.",
           "published": "2026-12-31T11:36:27.000Z",
           "source": "rte",
           "kind": "news",

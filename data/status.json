@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T09:59:10.962Z",
+  "generatedAt": "2027-01-01T18:07:12.891Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2027-01-01T09:59:10.962Z",
-      "fetchedAt": "2027-01-01T09:59:10.962Z",
+      "checkedAt": "2027-01-01T18:07:12.891Z",
+      "fetchedAt": "2027-01-01T18:07:12.891Z",
       "items": []
     },
     "ncsc": {
@@ -20,9 +20,19 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2027-01-01T09:59:10.962Z",
-      "fetchedAt": "2027-01-01T09:59:10.962Z",
+      "checkedAt": "2027-01-01T18:07:12.891Z",
+      "fetchedAt": "2027-01-01T18:07:12.891Z",
       "items": [
+        {
+          "id": "https://www.ncsc.gov.ie/pdfs/2701010234_CVE-2026-132519.pdf",
+          "title": "Vulnerability in Apple iOS 27 (CVE-2026-132519)",
+          "url": "https://www.ncsc.gov.ie/pdfs/2701010234_CVE-2026-132519.pdf",
+          "summary": "",
+          "published": "2027-01-01T00:00:00.000Z",
+          "source": "ncsc",
+          "kind": "cyber",
+          "topic": "Cyber security"
+        },
         {
           "id": "https://www.ncsc.gov.ie/pdfs/Invanti_ITSM_Security_incident.pdf",
           "title": "Ivanti ITSM Cyber Security Incident",
@@ -512,16 +522,6 @@
           "source": "ncsc",
           "kind": "cyber",
           "topic": "Cyber security"
-        },
-        {
-          "id": "https://www.ncsc.gov.ie/pdfs/2609180207_CVE-2026-76460.pdf",
-          "title": "Critical vulnerabilities in Cisco ISE Passive Identity Connector and Cisco Identity Services Engine",
-          "url": "https://www.ncsc.gov.ie/pdfs/2609180207_CVE-2026-76460.pdf",
-          "summary": "",
-          "published": "2026-09-18T00:00:00.000Z",
-          "source": "ncsc",
-          "kind": "cyber",
-          "topic": "Cyber security"
         }
       ]
     },
@@ -532,18 +532,18 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2027-01-01T09:59:10.962Z",
-      "fetchedAt": "2027-01-01T09:59:10.962Z",
+      "checkedAt": "2027-01-01T18:07:12.891Z",
+      "fetchedAt": "2027-01-01T18:07:12.891Z",
       "items": [
         {
-          "id": "https://www.thejournal.ie/met-eireann-snow-warning-7271956-Dec2026/",
-          "title": "New Year's Day snow and ice warning issued for parts of Munster",
-          "url": "https://www.thejournal.ie/met-eireann-snow-warning-7271956-Dec2026/",
-          "summary": "The warning has been issued for Limerick, Tipperary and northern parts of Cork and Waterford.",
-          "published": "2026-12-31T11:35:37.000Z",
+          "id": "https://www.thejournal.ie/ptsb-website-targeted-cyberattack-7272390-Jan2027/",
+          "title": "PTSB website taken offline after cyberattack",
+          "url": "https://www.thejournal.ie/ptsb-website-targeted-cyberattack-7272390-Jan2027/",
+          "summary": "A spokesperson said its online banking services were not affected and no customer data was compromised.",
+          "published": "2027-01-01T14:19:07.000Z",
           "source": "journal",
           "kind": "news",
-          "topic": "Weather & flooding"
+          "topic": "Cyber security"
         }
       ]
     },
@@ -554,8 +554,8 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2027-01-01T09:59:10.962Z",
-      "fetchedAt": "2027-01-01T09:59:10.962Z",
+      "checkedAt": "2027-01-01T18:07:12.891Z",
+      "fetchedAt": "2027-01-01T18:07:12.891Z",
       "items": [
         {
           "id": "https://www.rte.ie/news/ireland/2026/1229/1604193-mayo-search/",

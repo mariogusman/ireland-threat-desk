@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T18:07:12.891Z",
+  "generatedAt": "2027-01-01T23:56:01.208Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2027-01-01T18:07:12.891Z",
-      "fetchedAt": "2027-01-01T18:07:12.891Z",
+      "checkedAt": "2027-01-01T23:56:01.208Z",
+      "fetchedAt": "2027-01-01T23:56:01.208Z",
       "items": []
     },
     "ncsc": {
@@ -20,8 +20,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2027-01-01T18:07:12.891Z",
-      "fetchedAt": "2027-01-01T18:07:12.891Z",
+      "checkedAt": "2027-01-01T23:56:01.208Z",
+      "fetchedAt": "2027-01-01T23:56:01.208Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/2701010234_CVE-2026-132519.pdf",
@@ -532,8 +532,8 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2027-01-01T18:07:12.891Z",
-      "fetchedAt": "2027-01-01T18:07:12.891Z",
+      "checkedAt": "2027-01-01T23:56:01.208Z",
+      "fetchedAt": "2027-01-01T23:56:01.208Z",
       "items": [
         {
           "id": "https://www.thejournal.ie/ptsb-website-targeted-cyberattack-7272390-Jan2027/",
@@ -554,9 +554,19 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2027-01-01T18:07:12.891Z",
-      "fetchedAt": "2027-01-01T18:07:12.891Z",
+      "checkedAt": "2027-01-01T23:56:01.208Z",
+      "fetchedAt": "2027-01-01T23:56:01.208Z",
       "items": [
+        {
+          "id": "https://www.rte.ie/news/ireland/2027/0101/1604404-ice-frost-ireland/",
+          "title": "Warning of widespread ice and frost over weekend",
+          "url": "https://www.rte.ie/news/ireland/2027/0101/1604404-ice-frost-ireland/",
+          "summary": "Met Éireann has issued a cold weather advisory for the country, warning of widespread ice and frost.",
+          "published": "2027-01-01T00:00:00.000Z",
+          "source": "rte",
+          "kind": "news",
+          "topic": "Weather & flooding"
+        },
         {
           "id": "https://www.rte.ie/news/ireland/2026/1229/1604193-mayo-search/",
           "title": "Woman's body recovered from water in Co Mayo after search",

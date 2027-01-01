@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T21:28:29.617Z",
+  "generatedAt": "2027-01-01T02:12:39.161Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2026-12-31T21:28:29.617Z",
-      "fetchedAt": "2026-12-31T21:28:29.617Z",
+      "checkedAt": "2027-01-01T02:12:39.161Z",
+      "fetchedAt": "2027-01-01T02:12:39.161Z",
       "items": [
         {
           "id": "2.49.0.1.372.0.261231105004.90e1ceb1-21c8-4856-9588-282ce6b5d029",
@@ -35,8 +35,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2026-12-31T21:28:29.617Z",
-      "fetchedAt": "2026-12-31T21:28:29.617Z",
+      "checkedAt": "2027-01-01T02:12:39.161Z",
+      "fetchedAt": "2027-01-01T02:12:39.161Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/Invanti_ITSM_Security_incident.pdf",
@@ -547,8 +547,8 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2026-12-31T21:28:29.617Z",
-      "fetchedAt": "2026-12-31T21:28:29.617Z",
+      "checkedAt": "2027-01-01T02:12:39.161Z",
+      "fetchedAt": "2027-01-01T02:12:39.161Z",
       "items": [
         {
           "id": "https://www.thejournal.ie/met-eireann-snow-warning-7271956-Dec2026/",
@@ -556,26 +556,6 @@
           "url": "https://www.thejournal.ie/met-eireann-snow-warning-7271956-Dec2026/",
           "summary": "The warning has been issued for Limerick, Tipperary and northern parts of Cork and Waterford.",
           "published": "2026-12-31T11:35:37.000Z",
-          "source": "journal",
-          "kind": "news",
-          "topic": "Weather & flooding"
-        },
-        {
-          "id": "https://www.thejournal.ie/rio-de-janeiro-grapples-with-power-cuts-ahead-of-raucous-new-years-eve-celebrations-7271728-Dec2026/",
-          "title": "Rio de Janeiro grapples with power cuts ahead of raucous New Year's Eve celebrations",
-          "url": "https://www.thejournal.ie/rio-de-janeiro-grapples-with-power-cuts-ahead-of-raucous-new-years-eve-celebrations-7271728-Dec2026/",
-          "summary": "Dozens of artists will perform Thursday night at Réveillon, one of the world’s most famous New Year’s Eve celebrations, which is expected to draw 2.5 million people.",
-          "published": "2026-12-30T21:34:15.000Z",
-          "source": "journal",
-          "kind": "news",
-          "topic": "Service disruption"
-        },
-        {
-          "id": "https://www.thejournal.ie/weather-forecast-new-years-eve-2-7271700-Dec2026/",
-          "title": "It'll be a chilly New Year's Eve, with temperatures set to drop to -2C (and there might be snow)",
-          "url": "https://www.thejournal.ie/weather-forecast-new-years-eve-2-7271700-Dec2026/",
-          "summary": "Met Éireann has forecast a cold start to 2027, with temperatures dropping as low as -3 degrees on Friday night.",
-          "published": "2026-12-30T20:12:49.000Z",
           "source": "journal",
           "kind": "news",
           "topic": "Weather & flooding"
@@ -589,8 +569,8 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2026-12-31T21:28:29.617Z",
-      "fetchedAt": "2026-12-31T21:28:29.617Z",
+      "checkedAt": "2027-01-01T02:12:39.161Z",
+      "fetchedAt": "2027-01-01T02:12:39.161Z",
       "items": [
         {
           "id": "https://www.rte.ie/news/2026/1231/1604404-status-yellow-snow-ice/",

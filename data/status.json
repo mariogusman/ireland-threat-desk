@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-02T05:55:09.002Z",
+  "generatedAt": "2027-01-02T13:29:53.133Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2027-01-02T05:55:09.002Z",
-      "fetchedAt": "2027-01-02T05:55:09.002Z",
+      "checkedAt": "2027-01-02T13:29:53.133Z",
+      "fetchedAt": "2027-01-02T13:29:53.133Z",
       "items": []
     },
     "ncsc": {
@@ -20,8 +20,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2027-01-02T05:55:09.002Z",
-      "fetchedAt": "2027-01-02T05:55:09.002Z",
+      "checkedAt": "2027-01-02T13:29:53.133Z",
+      "fetchedAt": "2027-01-02T13:29:53.133Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/2701010234_CVE-2026-132519.pdf",
@@ -532,9 +532,19 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2027-01-02T05:55:09.002Z",
-      "fetchedAt": "2027-01-02T05:55:09.002Z",
+      "checkedAt": "2027-01-02T13:29:53.133Z",
+      "fetchedAt": "2027-01-02T13:29:53.133Z",
       "items": [
+        {
+          "id": "https://www.thejournal.ie/flights-to-from-middle-east-cancelled-strikes-iran-dublin-airport-7272679-Jan2027/",
+          "title": "Several European airlines cancel flights to Middle East in wake of Iran strikes",
+          "url": "https://www.thejournal.ie/flights-to-from-middle-east-cancelled-strikes-iran-dublin-airport-7272679-Jan2027/",
+          "summary": "Dublin Airport spokesperson Graeme McQueen said 16 flights are scheduled to operate between Dublin and the Middle East today.",
+          "published": "2027-01-02T12:01:49.000Z",
+          "source": "journal",
+          "kind": "news",
+          "topic": "Travel disruption"
+        },
         {
           "id": "https://www.thejournal.ie/tu-dublin-startup-taxpayer-loss-linc-collaboratory-7239879-Jan2027/",
           "title": "€1.3m Enterprise Ireland funding wiped out as TU Dublin startup goes bust",
@@ -564,8 +574,8 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2027-01-02T05:55:09.002Z",
-      "fetchedAt": "2027-01-02T05:55:09.002Z",
+      "checkedAt": "2027-01-02T13:29:53.133Z",
+      "fetchedAt": "2027-01-02T13:29:53.133Z",
       "items": [
         {
           "id": "https://www.rte.ie/news/ireland/2027/0101/1604404-ice-frost-ireland/",

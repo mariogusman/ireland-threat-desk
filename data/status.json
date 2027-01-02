@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T23:56:01.208Z",
+  "generatedAt": "2027-01-02T05:55:09.002Z",
   "sources": {
     "met": {
       "id": "met",
@@ -9,8 +9,8 @@
       "url": "https://www.met.ie/Open_Data/json/warning_IRELAND.json",
       "home": "https://www.met.ie/warnings-today.html",
       "ok": true,
-      "checkedAt": "2027-01-01T23:56:01.208Z",
-      "fetchedAt": "2027-01-01T23:56:01.208Z",
+      "checkedAt": "2027-01-02T05:55:09.002Z",
+      "fetchedAt": "2027-01-02T05:55:09.002Z",
       "items": []
     },
     "ncsc": {
@@ -20,8 +20,8 @@
       "url": "https://www.ncsc.gov.ie/news/alerts.rss",
       "home": "https://www.ncsc.gov.ie/news/",
       "ok": true,
-      "checkedAt": "2027-01-01T23:56:01.208Z",
-      "fetchedAt": "2027-01-01T23:56:01.208Z",
+      "checkedAt": "2027-01-02T05:55:09.002Z",
+      "fetchedAt": "2027-01-02T05:55:09.002Z",
       "items": [
         {
           "id": "https://www.ncsc.gov.ie/pdfs/2701010234_CVE-2026-132519.pdf",
@@ -532,9 +532,19 @@
       "url": "https://www.thejournal.ie/feed/",
       "home": "https://www.thejournal.ie/",
       "ok": true,
-      "checkedAt": "2027-01-01T23:56:01.208Z",
-      "fetchedAt": "2027-01-01T23:56:01.208Z",
+      "checkedAt": "2027-01-02T05:55:09.002Z",
+      "fetchedAt": "2027-01-02T05:55:09.002Z",
       "items": [
+        {
+          "id": "https://www.thejournal.ie/tu-dublin-startup-taxpayer-loss-linc-collaboratory-7239879-Jan2027/",
+          "title": "€1.3m Enterprise Ireland funding wiped out as TU Dublin startup goes bust",
+          "url": "https://www.thejournal.ie/tu-dublin-startup-taxpayer-loss-linc-collaboratory-7239879-Jan2027/",
+          "summary": "LINC Collaboratory focused on cybersecurity and AI, but went out of business ‘due to market changes’.",
+          "published": "2027-01-02T00:05:56.000Z",
+          "source": "journal",
+          "kind": "news",
+          "topic": "Cyber security"
+        },
         {
           "id": "https://www.thejournal.ie/ptsb-website-targeted-cyberattack-7272390-Jan2027/",
           "title": "PTSB website taken offline after cyberattack",
@@ -554,8 +564,8 @@
       "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
       "home": "https://www.rte.ie/news/ireland/",
       "ok": true,
-      "checkedAt": "2027-01-01T23:56:01.208Z",
-      "fetchedAt": "2027-01-01T23:56:01.208Z",
+      "checkedAt": "2027-01-02T05:55:09.002Z",
+      "fetchedAt": "2027-01-02T05:55:09.002Z",
       "items": [
         {
           "id": "https://www.rte.ie/news/ireland/2027/0101/1604404-ice-frost-ireland/",
